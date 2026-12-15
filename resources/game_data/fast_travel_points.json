@@ -1,1219 +1,1219 @@
 {
     "F94B3D32448028F24CE513B1302ACC94": {
-        "x": 628791.56,
-        "y": -610720.44,
-        "z": 28290.314,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_MiddleBoss_1",
         "localized_name": "Rotmist Root"
     },
     "5543641F4C980A9863F64685A91FE619": {
-        "x": 621794.3,
-        "y": -757914.56,
-        "z": 21127.602,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_MiddleBoss_3",
         "localized_name": "Forbidden Laboratory"
     },
     "EA56C74B459DAB2F5F596EA17049167A": {
-        "x": 405904.9,
-        "y": -729214.1,
-        "z": 22741.145,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_MiddleBoss_2",
         "localized_name": "Shinespore Root"
     },
     "16B14E084BBB4C71E9D07A9DC84B80BD": {
-        "x": 512111.75,
-        "y": -510662.66,
-        "z": 43480.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_A",
         "localized_name": "The Verdant Rootpath"
     },
     "D786C6324A293AB1560774B15B998290": {
-        "x": 491660.0,
-        "y": -593705.0,
-        "z": 17375.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_E",
         "localized_name": "Alluvion Lakefront"
     },
     "9FDF4C7C4CEB40E103E989A1C34A245D": {
-        "x": 600577.56,
-        "y": -599143.06,
-        "z": 29241.38,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_D",
         "localized_name": "Corroded Hollow"
     },
     "4B2462954566096EB1EB74A0B48E5C5D": {
-        "x": 592964.0,
-        "y": -625779.6,
-        "z": 17596.232,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_C_2",
         "localized_name": "Remnant Riverside"
     },
     "6FBBBA0F4CDDB97C81C58C917E8927BD": {
-        "x": 602911.06,
-        "y": -680562.44,
-        "z": 21863.082,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_I",
         "localized_name": "Boreal Summit"
     },
     "59D857664636366A726EB39EF372B315": {
-        "x": 621850.0,
-        "y": -742575.0,
-        "z": 23205.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_lab",
         "localized_name": "Abandoned Laboratory"
     },
     "839048604D716A58A64781A9A342B717": {
-        "x": 518900.25,
-        "y": -671976.2,
-        "z": 27418.047,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_N",
         "localized_name": "Gilded City Ruins"
     },
     "A5664AB74E0D030D03BF2DAF87C67A0F": {
-        "x": 501010.0,
-        "y": -748555.0,
-        "z": 41485.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_LastBoss",
         "localized_name": "Sealed Sanctum"
     },
     "C5F1A3CA46EAE25B999783B3ECC569ED": {
-        "x": 483205.0,
-        "y": -672790.0,
-        "z": 18210.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_L",
         "localized_name": "Spore Cloister"
     },
     "630C0726466D28CDB94B368AD12BFE63": {
-        "x": 477460.0,
-        "y": -724635.0,
-        "z": 19817.887,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_M",
         "localized_name": "Lacrymal Shoal"
     },
     "D758455B40BC4D1A8ABB3EB62DD009D3": {
-        "x": 570652.3,
-        "y": -558439.5,
-        "z": 22368.93,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_C_1",
         "localized_name": "Dusty Ravine"
     },
     "321E111B4B7AA9D901864F87404A70F2": {
-        "x": 524166.12,
-        "y": -567334.4,
-        "z": 25453.11,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WorldTree_B",
         "localized_name": "Whimsical Wisteria Grove"
     },
     "77699B11460416B57ADEDFB989B78E68": {
-        "x": -108666.75,
-        "y": 79119.87,
-        "z": 395.50513,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "Boss_KingWhale",
         "localized_name": "Deserted Islet"
     },
     "A51FC0C147435750046C48B254793A8B": {
-        "x": -265220.0,
-        "y": 173530.0,
-        "z": 5810.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "Boss_Forest",
         "localized_name": "Free Pal Alliance Tower Entrance"
     },
     "AECFED0D41AFEE11F30B4F9687BC3243": {
-        "x": -327531.78,
-        "y": -70410.55,
-        "z": 18970.016,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint1",
         "localized_name": "Mount Obsidian - Midpoint"
     },
     "5970E8E648D2A83AFDFF7C9151D9BEF5": {
-        "x": -367707.78,
-        "y": -114950.9,
-        "z": 61372.66,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint3",
         "localized_name": "Brothers of the Eternal Pyre Tower Entrance"
     },
     "2EC07ACC4505CB726DE38A84246CA999": {
-        "x": -414446.72,
-        "y": -24603.322,
-        "z": 3560.0862,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint4",
         "localized_name": "Ancient Civilization Ruins"
     },
     "5F426B49469368B0C131D3A6DB8F7831": {
-        "x": -465895.0,
-        "y": -62137.754,
-        "z": -1834.4438,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint5",
         "localized_name": "Fisherman's Point"
     },
     "F8E5CB8143F4FA2F6213E6B454569F87": {
-        "x": -416557.53,
-        "y": -90012.16,
-        "z": 23301.867,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint6",
         "localized_name": "Mount Obsidian - Anubis Statue"
     },
     "01ACCA6E4BDAA68220821FB05AB54E4D": {
-        "x": -383183.16,
-        "y": -210790.92,
-        "z": 819.818,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint7",
         "localized_name": "Beach of Everlasting Summer"
     },
     "65B10BB14ABDA9C2109167B21901D195": {
-        "x": 29780.533,
-        "y": 406913.2,
-        "z": 15662.839,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint9",
         "localized_name": "PIDF Tower Entrance"
     },
     "2BC5E46049E69D3549CFB58948BE3288": {
-        "x": -50300.984,
-        "y": 287392.38,
-        "z": 264.78598,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint11",
         "localized_name": "Sand Dunes Entrance"
     },
     "3697999C458BF8A3C7973382969FBDF9": {
-        "x": 35588.66,
-        "y": 321331.25,
-        "z": 623.0466,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint12",
         "localized_name": "Duneshelter"
     },
     "4669582D4081BF550AFB66A05D043A3D": {
-        "x": 117624.25,
-        "y": 400134.78,
-        "z": -1949.7037,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint13",
         "localized_name": "Deep Sand Dunes"
     },
     "DC0ECF9241B4410C59EE619F56D1106A": {
-        "x": -119037.29,
-        "y": 138340.36,
-        "z": -1220.292,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint14",
         "localized_name": "Cold Shore"
     },
     "71C4B2B2407F2BBBD77572A20C7FF0F5": {
-        "x": -80506.16,
-        "y": 141464.77,
-        "z": 8131.1357,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint15",
         "localized_name": "No Man's Trail"
     },
     "EC94023A4CA571FF0FD19E90944F4231": {
-        "x": -39402.426,
-        "y": 159611.86,
-        "z": 16996.168,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint16",
         "localized_name": "Icy Weasel Hill"
     },
     "2A2B744B41AC79964DAE6B89CAC51FC3": {
-        "x": 8000.5303,
-        "y": 111770.55,
-        "z": 2554.3777,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint17",
         "localized_name": "Unthawable Lake"
     },
     "22095BFA48A46172F8D154B2EBEB7493": {
-        "x": 102159.82,
-        "y": 48527.027,
-        "z": 28394.287,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint18",
         "localized_name": "Land of Absolute Zero"
     },
     "E0819EFB41581AEAC3A029B0EE2FE195": {
-        "x": 89624.984,
-        "y": 94363.32,
-        "z": 67279.08,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint20",
         "localized_name": "PAL Genetic Research Unit Tower Entrance"
     },
     "AEBCC3FF41ACF9252B3499A89E0BAD55": {
-        "x": -777490.0,
-        "y": -40589.0,
-        "z": 60158.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "SkyIsland_BOSS",
         "localized_name": "Azure Covenant Tower Entrance"
     },
     "26F321B44481BC01C5174D9D38409597": {
-        "x": -758105.0,
-        "y": -61810.0,
-        "z": 28905.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "SkyIsland_D",
         "localized_name": "The Azure Tapestry"
     },
     "C2EC8AFD4C5D84F814ED2E9E54E498FC": {
-        "x": -818013.06,
-        "y": 59827.72,
-        "z": 46837.625,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "SkyIsland_A",
         "localized_name": "Enchanted Firmament"
     },
     "0EBF6F3D441ACA707517B9B7BAA6590D": {
-        "x": -771309.94,
-        "y": 8647.208,
-        "z": 43073.56,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "SkyIsland_E",
         "localized_name": "Farcry Marsh"
     },
     "714B5DDC402A89D7FC703C9B0B2BF274": {
-        "x": -829095.7,
-        "y": -19262.846,
-        "z": 37892.625,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "SkyIsland_B",
         "localized_name": "Crystalline Archipelago"
     },
     "B34E33AD445D619D70AD6BBDBF7CDE4D": {
-        "x": -811466.56,
-        "y": -85874.31,
-        "z": 46247.586,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "SkyIsland_C",
         "localized_name": "Waterlily Gorge"
     },
     "CD9FE0D4490874187ED9919D0E4D2A09": {
-        "x": -237086.58,
-        "y": -100489.86,
-        "z": 515.7418,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint8",
         "localized_name": "Ruined Fortress City"
     },
     "902C96F44BC84002E39B52ACBFC61452": {
-        "x": -798776.8,
-        "y": -479574.8,
-        "z": -2050.2622,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint83",
         "localized_name": "Feybreak Shipwreck"
     },
     "4CCF456A440C6CD5F2347AAA3E163F21": {
-        "x": -117215.02,
-        "y": 446689.97,
-        "z": -1887.2981,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint63",
         "localized_name": "Arena Entrance"
     },
     "A136990F4E2C1C96C0384BA260CD0BC3": {
-        "x": -63520.734,
-        "y": -55005.938,
-        "z": -1731.8119,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint64",
         "localized_name": "Sakurajima - Mushroom Wetlands"
     },
     "F1A1AB834E138B2A938D0AA90E9A65E3": {
-        "x": -86709.57,
-        "y": -140441.75,
-        "z": -2030.9984,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint65",
         "localized_name": "Sakurajima - Southern Sandbar"
     },
     "49C3516D459F15C70ABEE88CD7F4D331": {
-        "x": -25522.21,
-        "y": -118365.34,
-        "z": 6257.67,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint67",
         "localized_name": "Moonflower Tower Entrance"
     },
     "1749FBB34126AB7711670481717C9FEC": {
-        "x": -25915.371,
-        "y": -78926.164,
-        "z": 3126.5598,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint68",
         "localized_name": "Cherry Blossom Crossroads"
     },
     "C4D494924DAB97D9E30AFB92B6029307": {
-        "x": 32787.098,
-        "y": -81420.33,
-        "z": -2019.838,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint69",
         "localized_name": "Sakurajima - Northern Rock Field"
     },
     "C808C5844EB34E9EDA773AA209CEBA01": {
-        "x": -2188.7988,
-        "y": -148545.86,
-        "z": 2988.4814,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint70",
         "localized_name": "Secluded Cemetery"
     },
     "10F777FB4B9BFA0CAD790887D87DDBC2": {
-        "x": -503990.0,
-        "y": -214380.0,
-        "z": -1845.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint71",
         "localized_name": "Scorched Ashland"
     },
     "916CC96142D38225BD3C9290D6321073": {
-        "x": -588140.0,
-        "y": -253780.0,
-        "z": 695.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint72",
         "localized_name": "Stone Pillar Cave Entrance"
     },
     "DEAA0D38438D8CF02BC7CC82621B33B0": {
-        "x": -792350.0,
-        "y": -251110.0,
-        "z": -558.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint73",
         "localized_name": "Loess Plains"
     },
     "F31B78014AD3954185416DA155E50CCD": {
-        "x": -698514.94,
-        "y": -322880.4,
-        "z": 15540.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint74",
         "localized_name": "Hidden Passage to the Oculus Gate"
     },
     "6D227CD3475783FB16D797B206DD8C13": {
-        "x": -760285.44,
-        "y": -354966.22,
-        "z": 4290.4717,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint75",
         "localized_name": "The Oculus Gate, Tower in Sight"
     },
     "9521FEBF4A6D0D02AE9F80AE9513B99C": {
-        "x": -888080.0,
-        "y": -433080.0,
-        "z": 19030.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint76",
         "localized_name": "Feybreak Tower Entrance"
     },
     "72626BD0492AD65E59BDB499C9BED99A": {
-        "x": -699510.0,
-        "y": -389030.0,
-        "z": 32620.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint78",
         "localized_name": "Scorched Hill"
     },
     "6B05B93C445473B5A9597A90CEBFF27B": {
-        "x": -591120.0,
-        "y": -484260.0,
-        "z": 6808.7915,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint79",
         "localized_name": "Deserted Ash Plateau"
     },
     "3A84A3DD43C34B936CE6F18842A6FE1D": {
-        "x": -671901.25,
-        "y": -172407.56,
-        "z": -443.9525,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint80",
         "localized_name": "Emberstone Plateau"
     },
     "23F4D1CB454D1E23F252C29447F5A384": {
-        "x": -572461.56,
-        "y": -287224.06,
-        "z": 26.334074,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint81",
         "localized_name": "Shield Dragon Tunnel"
     },
     "76B000914943BADDC56BCFBAE2BF051E": {
-        "x": -130060.375,
-        "y": -53406.69,
-        "z": 1715.6251,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint59",
         "localized_name": "Isle of Silence Church Ruins"
     },
     "866881DB443444AA7F4E7C8E5DCDAA29": {
-        "x": -250506.48,
-        "y": 341109.6,
-        "z": 2293.3206,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint60",
         "localized_name": "Marsh Island Church Ruins"
     },
     "2EE8ACF447C0CFC2C3C11E948E691448": {
-        "x": 168489.0,
-        "y": 221797.6,
-        "z": -2020.1418,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint86",
         "localized_name": "Isle of the Glacial Core"
     },
     "CF5FAE4A487231DDD8487C9B19453128": {
-        "x": -33882.15,
-        "y": 564292.5,
-        "z": -2106.5835,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint85",
         "localized_name": "Oasis Isle"
     },
     "52E1E065410F78AF13B18CB1136EC8D6": {
-        "x": -197915.22,
-        "y": 438001.44,
-        "z": -2071.6843,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint89",
         "localized_name": "Isle of Decayed Treasures"
     },
     "E74D687D4CAAF5EA085E0B8A76F8B652": {
-        "x": -335853.84,
-        "y": 335361.28,
-        "z": -2090.0576,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint84",
         "localized_name": "Sunlit Isle"
     },
     "5669E36645C97EE9F38D308738ED30A7": {
-        "x": -558410.44,
-        "y": 121112.1,
-        "z": -1607.2306,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint87",
         "localized_name": "Frostbitten Isle"
     },
     "F6AFBCDA4D7AF6C373407DBC8556FBAE": {
-        "x": -488718.2,
-        "y": -35724.94,
-        "z": -2096.6929,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint90",
         "localized_name": "Sealed Realm of Terraria"
     },
     "27508F284B175C5C2B9BFC85AD773E4F": {
-        "x": -209326.02,
-        "y": -249227.56,
-        "z": -2089.9614,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint88",
         "localized_name": "Phantom Isle"
     },
     "BD9306974C7C85C4B76B318D2A397F4C": {
-        "x": 14388.184,
-        "y": 476545.6,
-        "z": -1918.263,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint101",
         "localized_name": "Desiccated Coast"
     },
     "E8A85FF544C205E1B04F7E93109B8197": {
-        "x": -71914.8,
-        "y": 472172.2,
-        "z": -2019.3085,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint102",
         "localized_name": "Thirst's End"
     },
     "825ED1AD422E5E0C94332C835B74D3B4": {
-        "x": -38212.004,
-        "y": 406147.06,
-        "z": 10096.222,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint103",
         "localized_name": "Desert Backbone"
     },
     "4DA12CD449AA1A3DB7C6CABF9D6EA90D": {
-        "x": -105662.5,
-        "y": 400797.0,
-        "z": 5159.2085,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint104",
         "localized_name": "Sandbar of Solitude"
     },
     "C94EC2744732C721BA6144802FD11EC2": {
-        "x": 191211.2,
-        "y": 375334.7,
-        "z": 964.78546,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint105",
         "localized_name": "The Furthest Flats"
     },
     "2913E38E4924F762AF9B129303898A31": {
-        "x": 178736.56,
-        "y": 305772.44,
-        "z": -1604.7367,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint106",
         "localized_name": "Seaward Passage"
     },
     "C2A21FB148CA559F4814029637CEF75F": {
-        "x": 125988.695,
-        "y": 274597.84,
-        "z": 752.6667,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint107",
         "localized_name": "Frozen Dune Cape"
     },
     "2F3A56DA4022EB1E43D3439ECEE2AA2C": {
-        "x": 12156.847,
-        "y": 249201.39,
-        "z": 2949.056,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint108",
         "localized_name": "Windwatch Outlook"
     },
     "04CB216B487AD789C47E2DBA08B0B49F": {
-        "x": 69604.09,
-        "y": 196989.27,
-        "z": 20218.293,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint113",
         "localized_name": "Thawtide Cape"
     },
     "211BCB174B47C566C6F92E9CEB999F98": {
-        "x": 107940.74,
-        "y": -28036.3,
-        "z": 24447.9,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint114",
         "localized_name": "Garden Beneath the Astral Mountains"
     },
     "DD7137634D024A8FCFE6CB9F08887F86": {
-        "x": -38097.316,
-        "y": 53412.523,
-        "z": 278.38712,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint115",
         "localized_name": "Garden Beneath the Cliffs"
     },
     "341551F747D44FA84DB87F8C8D2DCB48": {
-        "x": -43926.746,
-        "y": -173600.95,
-        "z": 934.47943,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint116",
-        "localized_name": "Sakurajima: West Coast"
+        "localized_name": "Sakurajima - West Coast"
     },
     "15BD61D9481EE7F63CB32BB4E10A05CA": {
-        "x": -131353.92,
-        "y": 54481.742,
-        "z": -2063.9304,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint91",
         "localized_name": "Isle of Murmurs Beach"
     },
     "C5C2695D4EA3C55C419D7A8C8D184631": {
-        "x": -160345.17,
-        "y": 98540.79,
-        "z": 2792.7969,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint92",
         "localized_name": "Anubis Dunes"
     },
     "C1D34C6C424DD841005934936F590865": {
-        "x": 63442.54,
-        "y": 507395.38,
-        "z": -1871.3588,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "New_SmallIsland02",
         "localized_name": "Flamepulse Islet"
     },
     "31078A16494A996F94DC13828638EAD4": {
-        "x": -153135.81,
-        "y": 589409.5,
-        "z": -2038.8029,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "New_SmallIsland01",
         "localized_name": "Islet of Circular Ruins"
     },
     "4CE584574E74956A7F94D68D846F931D": {
-        "x": -451245.0,
-        "y": 363338.16,
-        "z": 12413.929,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "New_SmallIsland03",
         "localized_name": "Scouring Islet"
     },
     "CE7CDCFA48F15174B4FCF49C03F240ED": {
-        "x": -984033.7,
-        "y": -371189.75,
-        "z": -2048.8804,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "New_SmallIsland04",
         "localized_name": "Bicornis Islet"
     },
     "33A82FD24431633F5738F8AE02FFAC42": {
-        "x": -568698.6,
-        "y": -603451.94,
-        "z": -2010.9452,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "New_SmallIsland05",
         "localized_name": "Glacial Memento Islet"
     },
     "7A803ABD4C208C8D5C7EE197C9D2AD65": {
-        "x": -426910.2,
-        "y": -436850.9,
-        "z": -134.47757,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "New_SmallIsland06",
         "localized_name": "Sandstone Gate Islet"
     },
     "B5A9156C4C3911FD3A4FFA8F807DD5A4": {
-        "x": -61819.008,
-        "y": -246053.52,
-        "z": -1979.8654,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "New_SmallIsland07",
         "localized_name": "Suncrest Islet"
     },
     "618F02C546F191912D42398685A2BBA2": {
-        "x": -301681.94,
-        "y": -5184.112,
-        "z": 524.71594,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint112",
         "localized_name": "Heatwave Gate"
     },
     "B03880F34C398AEE56A024B8E510649D": {
-        "x": -266957.53,
-        "y": 93228.6,
-        "z": 5259.8403,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint93",
         "localized_name": "Whisperwind Cliffs"
     },
     "F3C0FFDE41C2BF4EFD8A068986C6B02E": {
-        "x": -236840.52,
-        "y": 34772.58,
-        "z": 13438.904,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint94",
         "localized_name": "Whisperwind Hill"
     },
     "37878F614B4EB008307DBBBDC7B79505": {
-        "x": -311508.88,
-        "y": 76832.29,
-        "z": 7803.8345,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint95",
         "localized_name": "Windscream Valley"
     },
     "B0609E19416F6731E997F89CF9B66A14": {
-        "x": -421434.34,
-        "y": 29307.666,
-        "z": 1858.3652,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint96",
         "localized_name": "Sea Breeze Coast"
     },
     "4DB2FF944B1E545F41FBC6AF86BEBEB5": {
-        "x": -259198.7,
-        "y": -59353.414,
-        "z": 10128.573,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint109",
         "localized_name": "Mount Obsidian - Second Ascent"
     },
     "837C6214424040FCEF9D48BA20E248BA": {
-        "x": -287201.44,
-        "y": -217568.95,
-        "z": 2651.3833,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint110",
         "localized_name": "Mount Obsidian Trail"
     },
     "20B16780488A8F23A80502BC608A0192": {
-        "x": -415272.22,
-        "y": -162408.61,
-        "z": 14643.447,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint111",
         "localized_name": "Dry Dunes"
     },
     "4667D69047622BF7A9FFD788D24B6131": {
-        "x": -119900.85,
-        "y": 351109.22,
-        "z": -789.13727,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint97",
         "localized_name": "Dustview Coast"
     },
     "C6A854194E8AF1B5CEF381A1A276CB92": {
-        "x": -156482.23,
-        "y": 317415.3,
-        "z": -2033.7722,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint98",
         "localized_name": "Altar of the Windcaller"
     },
     "F34810714796CFCEB04D7C8F7B41493D": {
-        "x": -224958.11,
-        "y": 285919.22,
-        "z": -1124.7188,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint99",
         "localized_name": "Mossanda Inner Coast"
     },
     "EC4896F44C4C9BD993DAE2B2C1F31BBA": {
-        "x": -74928.58,
-        "y": 212787.06,
-        "z": 9490.945,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint100",
         "localized_name": "Verdant Stream"
     },
     "FC8F024D40741A133EB9DA88201AE7F0": {
-        "x": -578061.0,
-        "y": -158216.08,
-        "z": 7648.4697,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint117",
         "localized_name": "Crimson Cliffs"
     },
     "59AABD184966FE16E9BA8EA0BD0EFDED": {
-        "x": -509887.22,
-        "y": -299269.03,
-        "z": 718.595,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint118",
         "localized_name": "Hill Entrance"
     },
     "CAC914F54EE678E09CF8ECA4D81E60A0": {
-        "x": -506737.8,
-        "y": -396063.44,
-        "z": 2103.6282,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint119",
         "localized_name": "Curved Redrock"
     },
     "A166CA6F4C1D191AA59951AD1CA49A92": {
-        "x": -603491.1,
-        "y": -338965.25,
-        "z": 16584.988,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint120",
         "localized_name": "Scarlet Outlook"
     },
     "4C1930B54689C3825400F6B3954FC07B": {
-        "x": -651722.9,
-        "y": -373365.22,
-        "z": 30373.21,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint121",
         "localized_name": "Crimson Labyrinth"
     },
     "8C1EE640439F980EA6BA3D9B256D4FAD": {
-        "x": -644486.0,
-        "y": -276536.5,
-        "z": 11481.623,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint122",
         "localized_name": "Crystallized Great Tree"
     },
     "82C086DB44672C9D828F19B3A383BE70": {
-        "x": -725188.75,
-        "y": -238441.89,
-        "z": 7291.6997,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint123",
         "localized_name": "Wildlands Floodgate"
     },
     "69A3B9E64018BA4C158BDDA7CD713463": {
-        "x": -714540.9,
-        "y": -458346.56,
-        "z": -2080.5579,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint124",
         "localized_name": "Oilfield Overlook"
     },
     "80729706432E53B2A3D07C82D14C8749": {
-        "x": -771223.4,
-        "y": -441798.28,
-        "z": -337.43472,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint125",
         "localized_name": "Shady Mushroom Cliffs"
     },
     "4618840B4FE6381FC6982AA5282F9614": {
-        "x": -810648.44,
-        "y": -393963.72,
-        "z": 5908.759,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint126",
         "localized_name": "Silent Lake"
     },
     "DC7376744AEDB97BBEB044AA3AACAB26": {
-        "x": -865524.3,
-        "y": -352355.03,
-        "z": -123.57442,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint127",
         "localized_name": "Azure Cliffs"
     },
     "F88417694DF90381B2B21D9E039B2CCD": {
-        "x": -923275.1,
-        "y": -385109.12,
-        "z": -258.75784,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint128",
         "localized_name": "Amethyst Outcrop"
     },
     "B795E2B14189A7D1EEAD6E97E89C91B7": {
-        "x": -886234.25,
-        "y": -483745.94,
-        "z": -1122.6705,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint129",
         "localized_name": "Exile's Cape"
     },
     "0994C20A46B5522FE17090973C3C5452": {
-        "x": 192505.83,
-        "y": -227006.47,
-        "z": 6371.875,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FootOfWorldTree",
         "localized_name": "Foot of the World Tree"
     },
     "6DB6B7B2431CA2EFFFC88EB45805BA6A": {
-        "x": -294830.0,
-        "y": 152240.0,
-        "z": 190.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint61",
         "localized_name": "Bridge of the Twin Knights"
     },
     "74270C2F45B8DCA66B6A1FAAA911D024": {
-        "x": -319000.0,
-        "y": 127170.0,
-        "z": -2049.4475,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint62",
         "localized_name": "Ravine Entrance"
     },
     "41E36D9A4B2BA79A3AD1B7B83B16F77D": {
-        "x": -137210.0,
-        "y": -91340.0,
-        "z": -2090.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint49",
         "localized_name": "Isle of Silence"
     },
     "F382ADAE4259150BF994FF873ECF242B": {
-        "x": -88645.85,
-        "y": -3922.8848,
-        "z": -876.45087,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint50",
         "localized_name": "Isle of Murmurs"
     },
     "91DAC6F34D2A9FD7F01471B5166C6C02": {
-        "x": -170400.0,
-        "y": -29240.0,
-        "z": -1930.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint51",
         "localized_name": "Kelpsea Hill"
     },
     "596996B948716D3FD2283C8B5C6E829C": {
-        "x": -450320.0,
-        "y": 112630.0,
-        "z": -2090.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint52",
         "localized_name": "Sea Breeze Archipelago - Castaway Beach"
     },
     "3E8E504B4A3975FD3862E1BC85A5D4F6": {
-        "x": -376750.0,
-        "y": 124630.0,
-        "z": 2270.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint53",
         "localized_name": "Sea Breeze Archipelago Church"
     },
     "8CA5E9774FF1BBC1156ABCA09E616480": {
-        "x": -374180.0,
-        "y": 63960.0,
-        "z": -1933.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint54",
         "localized_name": "Small Cove"
     },
     "7170881D44249E90902F728E240493AF": {
-        "x": -265980.0,
-        "y": 268690.0,
-        "z": -1979.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint55",
         "localized_name": "Islandhopper Coast"
     },
     "513E166044565A0BD3360F94142577E8": {
-        "x": -282110.0,
-        "y": 355570.0,
-        "z": -1940.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint56",
         "localized_name": "Marsh Island"
     },
     "6231802D40C81C00445379AE238D9F90": {
-        "x": -170718.69,
-        "y": 409753.16,
-        "z": 4049.16,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint57",
         "localized_name": "Eastern Wild Island"
     },
     "F6C005A14B38FE0B57F1C7869FD899CB": {
-        "x": -221399.27,
-        "y": 330684.53,
-        "z": -1744.8054,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint58",
         "localized_name": "Natural Bridge"
     },
     "15314BE94E2FB8D018D5749BE9A318F0": {
-        "x": -248770.11,
-        "y": 126205.84,
-        "z": 5847.363,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint41",
         "localized_name": "Cinnamoth Forest"
     },
     "DF9FB9CB41B43052A9C74FA79A826A50": {
-        "x": -338560.0,
-        "y": 107660.0,
-        "z": -1390.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint42",
         "localized_name": "Sealed Realm of the Ardent"
     },
     "B44AA24445864494E7569597ACCAEFC6": {
-        "x": -215388.52,
-        "y": 8854.223,
-        "z": 13150.679,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint43",
         "localized_name": "Deep Bamboo Thicket"
     },
     "3A0F123947BE045BC415C6B061A5285A": {
-        "x": -195236.17,
-        "y": 36718.49,
-        "z": 8293.606,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint44",
         "localized_name": "Sealed Realm of the Myriad Flames"
     },
     "75BD9923489E2A4EBCED5A81175D5928": {
-        "x": 6.0000005,
-        "y": -4.8830407e-05,
-        "z": 6588.961,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint48",
         "localized_name": "Pristine Snow Field"
     },
     "23B9E99C4A454B99220AF7B4A58FD8DE": {
-        "x": -326403.84,
-        "y": 55136.727,
-        "z": 6871.9824,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint25",
         "localized_name": "Ascetic Falls"
     },
     "A1BC65AA445619EF338E0388BC010648": {
-        "x": -349535.5,
-        "y": -4035.1057,
-        "z": 859.367,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint26",
         "localized_name": "Foot of the Volcano"
     },
     "79C561B747335A7A0A8FBF9FAE280E62": {
-        "x": -283781.0,
-        "y": 59352.684,
-        "z": 5226.3853,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint29",
         "localized_name": "Sealed Realm of the Swordmaster"
     },
     "B001852C491FF5E70C4747BFF9972924": {
-        "x": -218636.78,
-        "y": 58528.145,
-        "z": 3716.1538,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint30",
         "localized_name": "Investigator's Fork"
     },
     "16C7164C43E2B96BEDCC6696E2E592F7": {
-        "x": -257951.39,
-        "y": 151247.84,
-        "z": -8.337428,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint31",
         "localized_name": "Ancient Ritual Site"
     },
     "28D514E74B51FD9EB078A891DB0787C2": {
-        "x": -167684.92,
-        "y": 167519.23,
-        "z": 9175.596,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint32",
         "localized_name": "Mount Flopie Summit"
     },
     "F8DF603B4C750B37D943C9AF6A911946": {
-        "x": -221230.0,
-        "y": 165130.0,
-        "z": -54.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint33",
         "localized_name": "Lake Center"
     },
     "923B781345D2AB7ECED6BABD6E97ECE8": {
-        "x": -237610.0,
-        "y": 190610.0,
-        "z": 3987.783,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint34",
         "localized_name": "Hypocrite Hill"
     },
     "ACAE5FB04D48DE4197443E9C0993086B": {
-        "x": -151842.0,
-        "y": 213101.45,
-        "z": 3279.4417,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint35",
         "localized_name": "Sealed Realm of the Mystic"
     },
     "4D2F204549AB656CA1EA4B8E39C484F3": {
-        "x": -125476.0,
-        "y": 201720.0,
-        "z": 6886.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint36",
         "localized_name": "Snowy Mountain Crossroads"
     },
     "1BDEABA240B1699541C17F83E59E61DF": {
-        "x": -103434.984,
-        "y": 234761.17,
-        "z": 19438.463,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint37",
         "localized_name": "Frostbound Mountains Summit"
     },
     "A277AE6341EF40D84D711EA52303353F": {
-        "x": -115430.0,
-        "y": 289090.0,
-        "z": 3045.1614,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint38",
         "localized_name": "Sealed Realm of the Swift"
     },
     "2DE1702048A1D4A82126168C49BE51A9": {
-        "x": -177770.0,
-        "y": 265010.0,
-        "z": 873.1743,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint39",
         "localized_name": "Mossanda Forest"
     },
     "BF8B123244ADB794A06EA8A10503FBDD": {
-        "x": -219172.86,
-        "y": 226394.84,
-        "z": -1970.383,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint40",
         "localized_name": "Gobfin's Turf"
     },
     "603ED0CD4CFB9AFDC9E11F805594CCE5": {
-        "x": -317777.2,
-        "y": 212103.31,
-        "z": -762.5511,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint45",
         "localized_name": "Rayne Syndicate Tower Entrance"
     },
     "DDBBFFAF43D9219AE68DF98744DF0831": {
-        "x": -342035.0,
-        "y": 236885.0,
-        "z": -1751.6062,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint21",
         "localized_name": "Grassy Behemoth Hills"
     },
     "6282FE1E4029EDCDB14135AA4C171E4C": {
-        "x": -314840.0,
-        "y": 186850.0,
-        "z": 3270.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint22",
         "localized_name": "Desolate Church"
     },
     "6E03F8464BAD9E458B843AA30BE1CC8F": {
-        "x": -358785.0,
-        "y": 267940.0,
-        "z": 7910.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint23",
         "localized_name": "Hill of Beginnings"
     },
     "979BF2044C8E8FE559B598A95A83EDE3": {
-        "x": -346617.56,
-        "y": 191706.6,
-        "z": -308.70828,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint24",
         "localized_name": "Small Settlement"
     },
     "9FBB93D84811BE424A37C391DBFBB476": {
-        "x": -278468.03,
-        "y": 212679.42,
-        "z": -910.3164,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint27",
         "localized_name": "Sealed Realm of the Frozen Wings"
     },
     "41727100495D21DC905D309C53989914": {
-        "x": -302825.0,
-        "y": 241060.0,
-        "z": -1089.6859,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "FTPoint28",
         "localized_name": "Fort Ruins"
     },
     "47E04FF245A4FB6F4E1E9C864ED8F2B0": {
-        "x": 564135.0,
-        "y": -574054.25,
-        "z": 37021.555,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_WorldTree_1",
         "localized_name": "Dusty Ravine Watchtower"
     },
     "A9213E6E425F2F696D8B3EB19AA547FE": {
-        "x": 508240.53,
-        "y": -696869.5,
-        "z": 39688.38,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_WorldTree_2",
         "localized_name": "Gilded City Ruins Watchtower"
     },
     "D8C1A86541DACA78B1250AB9B85B7E67": {
-        "x": -197246.98,
-        "y": 140509.75,
-        "z": 9963.954,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_3",
         "localized_name": "Crescent Moon Shore Watchtower"
     },
     "0C0AF9F34C0491BCAD80B1BF355B9A98": {
-        "x": -194570.64,
-        "y": 14375.1,
-        "z": 17213.0,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_11",
         "localized_name": "Deep Bamboo Thicket Watchtower"
     },
     "3BF1495E406AD5F437DA5AA2134954A2": {
-        "x": -440660.47,
-        "y": -159426.78,
-        "z": 15264.548,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_15",
         "localized_name": "Dry Sandy Beach Watchtower"
     },
     "FD235A5B4F02CD76312A459D77398CA6": {
-        "x": -809414.25,
-        "y": 23955.219,
-        "z": 48140.3,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_22",
         "localized_name": "Sunreach Watchtower"
     },
     "11E3E3C44F040B34E3809CB69CD87435": {
-        "x": -348065.06,
-        "y": 151660.97,
-        "z": 11552.678,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_1",
         "localized_name": "Windswept Island Watchtower"
     },
     "58A29B814E069D61EC75B1A6E9658FC1": {
-        "x": -192413.88,
-        "y": 393187.28,
-        "z": 11260.543,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_2",
         "localized_name": "Eastern Wild Island Watchtower"
     },
     "CCCD29E444CEB548D5B5E589DAF086F2": {
-        "x": -30426.688,
-        "y": 364547.25,
-        "z": 9125.222,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_4",
         "localized_name": "Searing Dunes Watchtower"
     },
     "8A9AE3B44AD758EDD7FE44BA9B75000B": {
-        "x": 85482.984,
-        "y": 306597.12,
-        "z": 17835.303,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_5",
         "localized_name": "Sandstone Plateau Watchtower"
     },
     "DEE0F8BB4609C83285CE6CA80B84B679": {
-        "x": -169159.0,
-        "y": 251231.89,
-        "z": 18801.836,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_6",
         "localized_name": "Verdant Stream Watchtower"
     },
     "E9FC08444BFE7E3EE6E06F84AC8688EC": {
-        "x": -26445.188,
-        "y": 140098.22,
-        "z": 24138.191,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_7",
         "localized_name": "Icy Weasel Hill Watchtower"
     },
     "84D48EA34666191781868E809ACBCBCE": {
-        "x": 80120.2,
-        "y": 21277.258,
-        "z": 33828.99,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_8",
         "localized_name": "Astral Mountains Garden Watchtower"
     },
     "EDE1AB2C44B1846879BB789C3951B2F7": {
-        "x": -291317.66,
-        "y": 50195.65,
-        "z": 14675.524,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_9",
         "localized_name": "Bamboo Groves Watchtower"
     },
     "4C204C3842EAB210A7A9DA9D2CF9CBBE": {
-        "x": -428372.0,
-        "y": 81104.96,
-        "z": 2593.4348,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_10",
         "localized_name": "Sea Breeze Archipelago Watchtower"
     },
     "F46296FF4274FEDBF32DC5957835A18A": {
-        "x": -49811.684,
-        "y": -104909.195,
-        "z": 6064.368,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_12",
         "localized_name": "Sakurajima Watchtower"
     },
     "E8351DF348B268672F0A219840C6BE47": {
-        "x": -364381.7,
-        "y": -55619.266,
-        "z": 21182.738,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_13",
         "localized_name": "Scorched Obsidian Watchtower"
     },
     "6948B7914C8D1701DB7F4081E4D970E5": {
-        "x": -627561.25,
-        "y": -208730.97,
-        "z": 20437.008,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_18",
         "localized_name": "Burning Fault Watchtower"
     },
     "5FA6EB494384E4134BAA589F02A580DC": {
-        "x": -784793.9,
-        "y": -354726.72,
-        "z": 19680.756,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_20",
         "localized_name": "Frozen Coral Hill Watchtower"
     },
     "328BCAC94E01988D944C4F85D49E457C": {
-        "x": -741294.8,
-        "y": -283378.06,
-        "z": 31715.244,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_17",
         "localized_name": "Loess Plains Watchtower"
     },
     "C5E2ABA14A8F6D35EF4A81AD47EC19C9": {
-        "x": -629186.6,
-        "y": -425621.62,
-        "z": 29177.29,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_19",
         "localized_name": "Scorched Plateau Watchtower"
     },
     "479A228C4032AAF144B3808E753E1690": {
-        "x": -634614.8,
-        "y": -310380.88,
-        "z": 34943.29,
+        "x": 0,
+        "y": 0,
+        "z": 0,
         "id": "WatchTower_21",
         "localized_name": "Arid Wasteland Watchtower"
     }

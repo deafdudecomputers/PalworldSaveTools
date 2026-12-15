@@ -1,29 +1,9 @@
 {
     "quests": [
         {
-            "id": "Hidden_ChangeWeaponBulletTutorialTrigger",
-            "type": "Hidden",
-            "name": "Hidden ChangeWeaponBulletTutorialTrigger"
-        },
-        {
-            "id": "Hidden_WhaleWhistlePickUpTrigger",
-            "type": "Hidden",
-            "name": "Hidden WhaleWhistlePickUpTrigger"
-        },
-        {
-            "id": "Hidden_WhaleWhistleTrigger",
-            "type": "Hidden",
-            "name": "Hidden WhaleWhistleTrigger"
-        },
-        {
             "id": "Main_BaseCampLevel",
             "type": "Main",
             "name": "Main BaseCampLevel"
-        },
-        {
-            "id": "Main_BeginAdventure",
-            "type": "Main",
-            "name": "Main BeginAdventure"
         },
         {
             "id": "Main_BuildHatchingMachine",
@@ -41,11 +21,6 @@
             "name": "Main BuildWorkBench Old"
         },
         {
-            "id": "Main_BuildWorkbench",
-            "type": "Main",
-            "name": "Main BuildWorkbench"
-        },
-        {
             "id": "Main_Capture30Pal",
             "type": "Main",
             "name": "Main Capture30Pal"
@@ -61,19 +36,9 @@
             "name": "Main CapturePal"
         },
         {
-            "id": "Main_CaptureSheepBall",
-            "type": "Main",
-            "name": "Main CaptureSheepBall"
-        },
-        {
             "id": "Main_CaptureSheepBall_Old",
             "type": "Main",
             "name": "Main CaptureSheepBall Old"
-        },
-        {
-            "id": "Main_CatchPal",
-            "type": "Main",
-            "name": "Main CatchPal"
         },
         {
             "id": "Main_CollectCrystal",
@@ -81,19 +46,9 @@
             "name": "Main CollectCrystal"
         },
         {
-            "id": "Main_CollectKeySpheres",
-            "type": "Main",
-            "name": "Main CollectKeySpheres"
-        },
-        {
             "id": "Main_CraftMealPouch",
             "type": "Main",
             "name": "Main CraftMealPouch"
-        },
-        {
-            "id": "Main_CraftPalGear",
-            "type": "Main",
-            "name": "Main CraftPalGear"
         },
         {
             "id": "Main_CraftPalSphere",
@@ -104,11 +59,6 @@
             "id": "Main_CraftShield",
             "type": "Main",
             "name": "Main CraftShield"
-        },
-        {
-            "id": "Main_CraftTools",
-            "type": "Main",
-            "name": "Main CraftTools"
         },
         {
             "id": "Main_Craft_PalGear",
@@ -136,19 +86,9 @@
             "name": "Main DefeatGrassBoss"
         },
         {
-            "id": "Main_DefeatKingWhale",
-            "type": "Main",
-            "name": "Main DefeatKingWhale"
-        },
-        {
             "id": "Main_DefeatSakurajimaBoss",
             "type": "Main",
             "name": "Main DefeatSakurajimaBoss"
-        },
-        {
-            "id": "Main_DefeatSkyIslandBoss",
-            "type": "Main",
-            "name": "Main DefeatSkyIslandBoss"
         },
         {
             "id": "Main_DefeatSnowyMountainBoss",
@@ -169,21 +109,6 @@
             "id": "Main_DefeatWildBoss",
             "type": "Main",
             "name": "Main DefeatWildBoss"
-        },
-        {
-            "id": "Main_DefeatWorldTreeDragon",
-            "type": "Main",
-            "name": "Main DefeatWorldTreeDragon"
-        },
-        {
-            "id": "Main_DefeatWorldTreeMiddleBoss",
-            "type": "Main",
-            "name": "Main DefeatWorldTreeMiddleBoss"
-        },
-        {
-            "id": "Main_EatFood",
-            "type": "Main",
-            "name": "Main EatFood"
         },
         {
             "id": "Main_EquipClothArmor",
@@ -211,61 +136,6 @@
             "name": "Main PickupWood"
         },
         {
-            "id": "Main_PrepareEquipment",
-            "type": "Main",
-            "name": "Main PrepareEquipment"
-        },
-        {
-            "id": "Main_RayneSyndicate",
-            "type": "Main",
-            "name": "Main RayneSyndicate"
-        },
-        {
-            "id": "Main_ReachWorldTree",
-            "type": "Main",
-            "name": "Main ReachWorldTree"
-        },
-        {
-            "id": "Main_ReturnSmallVillage",
-            "type": "Main",
-            "name": "Main ReturnSmallVillage"
-        },
-        {
-            "id": "Main_SmallVillage",
-            "type": "Main",
-            "name": "Main SmallVillage"
-        },
-        {
-            "id": "Main_StatusUp",
-            "type": "Main",
-            "name": "Main StatusUp"
-        },
-        {
-            "id": "Main_TalkGrassBoss",
-            "type": "Main",
-            "name": "Main TalkGrassBoss"
-        },
-        {
-            "id": "Main_TalkSkyBoss",
-            "type": "Main",
-            "name": "Main TalkSkyBoss"
-        },
-        {
-            "id": "Main_TalkSkyBossAgain",
-            "type": "Main",
-            "name": "Main TalkSkyBossAgain"
-        },
-        {
-            "id": "Main_TalkWorldTreeNPC",
-            "type": "Main",
-            "name": "Main TalkWorldTreeNPC"
-        },
-        {
-            "id": "Main_TutorialStart",
-            "type": "Main",
-            "name": "Main TutorialStart"
-        },
-        {
             "id": "Main_UnlockFastTravel",
             "type": "Main",
             "name": "Main UnlockFastTravel"
@@ -286,29 +156,9 @@
             "name": "Main UseGlider"
         },
         {
-            "id": "Main_WorkPal",
-            "type": "Main",
-            "name": "Main WorkPal"
-        },
-        {
             "id": "Main_WorkerPal",
             "type": "Main",
             "name": "Main WorkerPal"
-        },
-        {
-            "id": "Main_WorldTreeAbyss",
-            "type": "Main",
-            "name": "Main WorldTreeAbyss"
-        },
-        {
-            "id": "Sub_Angler01",
-            "type": "Sub",
-            "name": "Sub Angler01"
-        },
-        {
-            "id": "Sub_BossDefeatReward",
-            "type": "Sub",
-            "name": "Sub BossDefeatReward"
         },
         {
             "id": "Sub_Breeder01",
@@ -331,31 +181,6 @@
             "name": "Sub Breeder04"
         },
         {
-            "id": "Sub_DeliveryQuartz",
-            "type": "Sub",
-            "name": "Sub DeliveryQuartz"
-        },
-        {
-            "id": "Sub_DeliveryRainbowCrystal",
-            "type": "Sub",
-            "name": "Sub DeliveryRainbowCrystal"
-        },
-        {
-            "id": "Sub_DeliverySkyIslandOre",
-            "type": "Sub",
-            "name": "Sub DeliverySkyIslandOre"
-        },
-        {
-            "id": "Sub_DeliverySulfur",
-            "type": "Sub",
-            "name": "Sub DeliverySulfur"
-        },
-        {
-            "id": "Sub_DeliveryWood_Fine",
-            "type": "Sub",
-            "name": "Sub DeliveryWood Fine"
-        },
-        {
             "id": "Sub_Farmer01",
             "type": "Sub",
             "name": "Sub Farmer01"
@@ -374,41 +199,6 @@
             "id": "Sub_Farmer04",
             "type": "Sub",
             "name": "Sub Farmer04"
-        },
-        {
-            "id": "Sub_FoodReward",
-            "type": "Sub",
-            "name": "Sub FoodReward"
-        },
-        {
-            "id": "Sub_HowSurviveWorldTree",
-            "type": "Sub",
-            "name": "Sub HowSurviveWorldTree"
-        },
-        {
-            "id": "Sub_Kigurumi01",
-            "type": "Sub",
-            "name": "Sub Kigurumi01"
-        },
-        {
-            "id": "Sub_Kigurumi01_Replay",
-            "type": "Sub",
-            "name": "Sub Kigurumi01 Replay"
-        },
-        {
-            "id": "Sub_LoneWolf01",
-            "type": "Sub",
-            "name": "Sub LoneWolf01"
-        },
-        {
-            "id": "Sub_LoneWolf02",
-            "type": "Sub",
-            "name": "Sub LoneWolf02"
-        },
-        {
-            "id": "Sub_LoneWolf03",
-            "type": "Sub",
-            "name": "Sub LoneWolf03"
         },
         {
             "id": "Sub_Nomad01",
@@ -431,61 +221,6 @@
             "name": "Sub Nomad04"
         },
         {
-            "id": "Sub_PalCaptureCountReward",
-            "type": "Sub",
-            "name": "Sub PalCaptureCountReward"
-        },
-        {
-            "id": "Sub_PalDisplay_A_01",
-            "type": "Sub",
-            "name": "Sub PalDisplay A 01"
-        },
-        {
-            "id": "Sub_PalDisplay_B_01",
-            "type": "Sub",
-            "name": "Sub PalDisplay B 01"
-        },
-        {
-            "id": "Sub_PalDisplay_C_01",
-            "type": "Sub",
-            "name": "Sub PalDisplay C 01"
-        },
-        {
-            "id": "Sub_PalDisplay_D_01",
-            "type": "Sub",
-            "name": "Sub PalDisplay D 01"
-        },
-        {
-            "id": "Sub_PalDisplay_E_01",
-            "type": "Sub",
-            "name": "Sub PalDisplay E 01"
-        },
-        {
-            "id": "Sub_PalDisplay_F_01",
-            "type": "Sub",
-            "name": "Sub PalDisplay F 01"
-        },
-        {
-            "id": "Sub_PalDisplay_G_01",
-            "type": "Sub",
-            "name": "Sub PalDisplay G 01"
-        },
-        {
-            "id": "Sub_PalDisplay_H_01",
-            "type": "Sub",
-            "name": "Sub PalDisplay H 01"
-        },
-        {
-            "id": "Sub_PalDisplay_I_01",
-            "type": "Sub",
-            "name": "Sub PalDisplay I 01"
-        },
-        {
-            "id": "Sub_PaldexReward",
-            "type": "Sub",
-            "name": "Sub PaldexReward"
-        },
-        {
             "id": "Sub_Ranger01",
             "type": "Sub",
             "name": "Sub Ranger01"
@@ -504,26 +239,6 @@
             "id": "Sub_Ranger04",
             "type": "Sub",
             "name": "Sub Ranger04"
-        },
-        {
-            "id": "Sub_RookieExpeditionTeam01",
-            "type": "Sub",
-            "name": "Sub RookieExpeditionTeam01"
-        },
-        {
-            "id": "Sub_RookieExpeditionTeam02",
-            "type": "Sub",
-            "name": "Sub RookieExpeditionTeam02"
-        },
-        {
-            "id": "Sub_RookieExpeditionTeam03",
-            "type": "Sub",
-            "name": "Sub RookieExpeditionTeam03"
-        },
-        {
-            "id": "Sub_RookieExpeditionTeam04",
-            "type": "Sub",
-            "name": "Sub RookieExpeditionTeam04"
         },
         {
             "id": "Sub_Scholar01",
@@ -546,41 +261,6 @@
             "name": "Sub Scholar04"
         },
         {
-            "id": "Sub_StrongOldMan01",
-            "type": "Sub",
-            "name": "Sub StrongOldMan01"
-        },
-        {
-            "id": "Sub_StrongOldMan02",
-            "type": "Sub",
-            "name": "Sub StrongOldMan02"
-        },
-        {
-            "id": "Sub_StrongOldMan03",
-            "type": "Sub",
-            "name": "Sub StrongOldMan03"
-        },
-        {
-            "id": "Sub_StrongOldMan04",
-            "type": "Sub",
-            "name": "Sub StrongOldMan04"
-        },
-        {
-            "id": "Sub_StrongOldMan05",
-            "type": "Sub",
-            "name": "Sub StrongOldMan05"
-        },
-        {
-            "id": "Sub_YakushimaBoss002",
-            "type": "Sub",
-            "name": "Sub YakushimaBoss002"
-        },
-        {
-            "id": "Sub_YakushimaDungeon",
-            "type": "Sub",
-            "name": "Sub YakushimaDungeon"
-        },
-        {
             "id": "Sub_Zoe01",
             "type": "Sub",
             "name": "Sub Zoe01"
@@ -589,26 +269,6 @@
             "id": "Sub_Zoe02",
             "type": "Sub",
             "name": "Sub Zoe02"
-        },
-        {
-            "id": "Sub_Zoe03",
-            "type": "Sub",
-            "name": "Sub Zoe03"
-        },
-        {
-            "id": "Sub_Zoe04",
-            "type": "Sub",
-            "name": "Sub Zoe04"
-        },
-        {
-            "id": "Sub_Zoe_Halloween",
-            "type": "Sub",
-            "name": "Sub Zoe Halloween"
-        },
-        {
-            "id": "Test_UnlockAreaBarriers",
-            "type": "Main",
-            "name": "Test UnlockAreaBarriers"
         }
     ]
 }
