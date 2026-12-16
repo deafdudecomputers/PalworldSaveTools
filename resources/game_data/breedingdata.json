@@ -1818,7 +1818,7 @@
             "combi_rank": 1600,
             "rarity": 6,
             "ignore_combi": false,
-            "icon": "/icons/pals/T_Thunderdog_Ice_icon_normal.webp"
+            "icon": "/icons/pals/T_ThunderDog_Ice_icon_normal.webp"
         },
         "ThunderDragonMan": {
             "name": "Orserk",
@@ -3394,6 +3394,46 @@
             "parent_a": "Mothman",
             "parent_b": "Mothman",
             "child": "Mothman"
+        },
+        {
+            "parent_a": "ThunderBird",
+            "parent_b": "GrassPanda",
+            "child": "ElecPanda"
+        },
+        {
+            "parent_a": "FlowerDoll",
+            "parent_b": "LeafPrincess",
+            "child": "LilyQueen"
+        },
+        {
+            "parent_a": "RedArmorBird",
+            "parent_b": "SnowPeafowl",
+            "child": "Horus"
+        },
+        {
+            "parent_a": "SkyDragon",
+            "parent_b": "BlueThunderHorse",
+            "child": "ThunderDragonMan"
+        },
+        {
+            "parent_a": "GhostBeast",
+            "parent_b": "WhiteShieldDragon",
+            "child": "BlackGriffon"
+        },
+        {
+            "parent_a": "MoonChild",
+            "parent_b": "GrimGirl",
+            "child": "MoonQueen"
+        },
+        {
+            "parent_a": "SleeveRabbit",
+            "parent_b": "WhiteTiger",
+            "child": "SnowTigerBeastman"
+        },
+        {
+            "parent_a": "LotusDragon",
+            "parent_b": "GhostDragon",
+            "child": "BlueSkyDragon"
         }
     ],
     "child_to_parents_formula": {
@@ -139743,30 +139783,50 @@
             {
                 "parent_a": "LilyQueen",
                 "parent_b": "LilyQueen"
+            },
+            {
+                "parent_a": "FlowerDoll",
+                "parent_b": "LeafPrincess"
             }
         ],
         "Horus": [
             {
                 "parent_a": "Horus",
                 "parent_b": "Horus"
+            },
+            {
+                "parent_a": "RedArmorBird",
+                "parent_b": "SnowPeafowl"
             }
         ],
         "ElecPanda": [
             {
                 "parent_a": "ElecPanda",
                 "parent_b": "ElecPanda"
+            },
+            {
+                "parent_a": "ThunderBird",
+                "parent_b": "GrassPanda"
             }
         ],
         "ThunderDragonMan": [
             {
                 "parent_a": "ThunderDragonMan",
                 "parent_b": "ThunderDragonMan"
+            },
+            {
+                "parent_a": "SkyDragon",
+                "parent_b": "BlueThunderHorse"
             }
         ],
         "BlackGriffon": [
             {
                 "parent_a": "BlackGriffon",
                 "parent_b": "BlackGriffon"
+            },
+            {
+                "parent_a": "GhostBeast",
+                "parent_b": "WhiteShieldDragon"
             }
         ],
         "Umihebi_Fire": [
@@ -139917,6 +139977,10 @@
             {
                 "parent_a": "MoonQueen",
                 "parent_b": "MoonQueen"
+            },
+            {
+                "parent_a": "MoonChild",
+                "parent_b": "GrimGirl"
             }
         ],
         "DarkAlien": [
@@ -139941,6 +140005,10 @@
             {
                 "parent_a": "SnowTigerBeastman",
                 "parent_b": "SnowTigerBeastman"
+            },
+            {
+                "parent_a": "SleeveRabbit",
+                "parent_b": "WhiteTiger"
             }
         ],
         "Kitsunebi_Ice": [
@@ -140715,6 +140783,10 @@
             {
                 "parent_a": "BlueSkyDragon",
                 "parent_b": "BlueSkyDragon"
+            },
+            {
+                "parent_a": "LotusDragon",
+                "parent_b": "GhostDragon"
             }
         ],
         "FlowerPrince": [

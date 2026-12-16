@@ -455,6 +455,9 @@ def update_pal_data():
     if not icon_rows and (not monster_rows):
         print('  No pal rows found in exports. Skipping.')
         return
+    if not monster_rows:
+        print('  No monster parameter rows found in exports. Skipping pal data update to preserve existing data.')
+        return
     _monster_rows_ci = {k.lower(): v for k, v in monster_rows.items()}
     _pal_name_l10n_lower = {}
     for k, v in pal_name_l10n.items():
@@ -2843,6 +2846,7 @@ def _write_merged_files():
             merged_group[merged_name][k] = {}
     src_map = {'pals': 'paldata.json', 'npcs': 'npcdata.json', 'passives': 'passivedata.json', 'skills': 'skilldata.json', 'elements': 'elementdata.json', 'structures': 'structuredata.json', 'technology': 'technologydata.json', 'items': 'itemdata.json', 'lab_research': 'labresearchdata.json', 'items_dynamic': 'items_dynamic.json', 'friendship': 'friendship.json'}
     for merged_name, merged in merged_group.items():
+        existing_merged = load_resource_json(merged_name) or {}
         for key in list(merged.keys()):
             src_fname = src_map.get(key)
             if not src_fname:
@@ -2853,9 +2857,19 @@ def _write_merged_files():
                     val = data.get(key, data if key in ['lab_research', 'items_dynamic', 'friendship'] else {})
                 else:
                     val = data
+                if isinstance(val, list) and len(val) == 0 and isinstance(existing_merged.get(key), list) and len(existing_merged.get(key)) > 0:
+                    print(f'  Warning: {src_fname} produced empty {key}; preserving existing {merged_name}:{key}')
+                    val = existing_merged.get(key)
+                elif isinstance(val, dict) and len(val) == 0 and isinstance(existing_merged.get(key), dict) and len(existing_merged.get(key)) > 0:
+                    print(f'  Warning: {src_fname} produced empty {key}; preserving existing {merged_name}:{key}')
+                    val = existing_merged.get(key)
                 merged[key] = val
             else:
-                print(f'  Warning: {src_fname} not found, writing empty {key}')
+                if key in existing_merged and existing_merged[key]:
+                    print(f'  Warning: {src_fname} not found, preserving existing {key} from {merged_name}')
+                    merged[key] = existing_merged[key]
+                else:
+                    print(f'  Warning: {src_fname} not found, writing empty {key}')
         path = RESOURCES_DIR / merged_name
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(merged, f, indent=4, ensure_ascii=False)

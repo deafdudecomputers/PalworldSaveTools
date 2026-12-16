@@ -6,6 +6,16 @@
             "name": "Hidden ChangeWeaponBulletTutorialTrigger"
         },
         {
+            "id": "Hidden_TowerBossBase_SakurajimaBoss_Caramel",
+            "type": "Hidden",
+            "name": "Hidden TowerBossBase SakurajimaBoss Caramel"
+        },
+        {
+            "id": "Hidden_TowerBossBase_SakurajimaBoss_Sweet",
+            "type": "Hidden",
+            "name": "Hidden TowerBossBase SakurajimaBoss Sweet"
+        },
+        {
             "id": "Hidden_WhaleWhistlePickUpTrigger",
             "type": "Hidden",
             "name": "Hidden WhaleWhistlePickUpTrigger"
@@ -306,9 +316,54 @@
             "name": "Sub Angler01"
         },
         {
+            "id": "Sub_BossCapture_Auri",
+            "type": "Sub",
+            "name": "Sub BossCapture Auri"
+        },
+        {
+            "id": "Sub_BossCapture_DesertBoss",
+            "type": "Sub",
+            "name": "Sub BossCapture DesertBoss"
+        },
+        {
+            "id": "Sub_BossCapture_ElectricBoss",
+            "type": "Sub",
+            "name": "Sub BossCapture ElectricBoss"
+        },
+        {
+            "id": "Sub_BossCapture_Lily",
+            "type": "Sub",
+            "name": "Sub BossCapture Lily"
+        },
+        {
+            "id": "Sub_BossCapture_Saya",
+            "type": "Sub",
+            "name": "Sub BossCapture Saya"
+        },
+        {
+            "id": "Sub_BossCapture_SnowBoss",
+            "type": "Sub",
+            "name": "Sub BossCapture SnowBoss"
+        },
+        {
+            "id": "Sub_BossCapture_VikingBoss",
+            "type": "Sub",
+            "name": "Sub BossCapture VikingBoss"
+        },
+        {
+            "id": "Sub_BossCapture_WorldTreeDragon",
+            "type": "Sub",
+            "name": "Sub BossCapture WorldTreeDragon"
+        },
+        {
             "id": "Sub_BossDefeatReward",
             "type": "Sub",
             "name": "Sub BossDefeatReward"
+        },
+        {
+            "id": "Sub_BossRejoin_WorldTreeDragon",
+            "type": "Sub",
+            "name": "Sub BossRejoin WorldTreeDragon"
         },
         {
             "id": "Sub_Breeder01",
@@ -546,6 +601,11 @@
             "name": "Sub Scholar04"
         },
         {
+            "id": "Sub_SkinChange",
+            "type": "Sub",
+            "name": "Sub SkinChange"
+        },
+        {
             "id": "Sub_StrongOldMan01",
             "type": "Sub",
             "name": "Sub StrongOldMan01"
@@ -569,6 +629,116 @@
             "id": "Sub_StrongOldMan05",
             "type": "Sub",
             "name": "Sub StrongOldMan05"
+        },
+        {
+            "id": "Sub_TowerBossAwaken_DesertBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossAwaken DesertBoss"
+        },
+        {
+            "id": "Sub_TowerBossAwaken_ElectricBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossAwaken ElectricBoss"
+        },
+        {
+            "id": "Sub_TowerBossAwaken_GrassBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossAwaken GrassBoss"
+        },
+        {
+            "id": "Sub_TowerBossAwaken_Lily",
+            "type": "Sub",
+            "name": "Sub TowerBossAwaken Lily"
+        },
+        {
+            "id": "Sub_TowerBossAwaken_SakurajimaBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossAwaken SakurajimaBoss"
+        },
+        {
+            "id": "Sub_TowerBossAwaken_SnowBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossAwaken SnowBoss"
+        },
+        {
+            "id": "Sub_TowerBossAwaken_SorajimaBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossAwaken SorajimaBoss"
+        },
+        {
+            "id": "Sub_TowerBossAwaken_VikingBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossAwaken VikingBoss"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_Awaken_DesertBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin Awaken DesertBoss"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_Awaken_ElectricBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin Awaken ElectricBoss"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_Awaken_SakurajimaBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin Awaken SakurajimaBoss"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_Awaken_SnowBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin Awaken SnowBoss"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_Awaken_SorajimaBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin Awaken SorajimaBoss"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_Awaken_VikingBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin Awaken VikingBoss"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_DesertBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin DesertBoss"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_ElectricBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin ElectricBoss"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_Lily",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin Lily"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_Lily_Awaken",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin Lily Awaken"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_SakurajimaBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin SakurajimaBoss"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_SnowBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin SnowBoss"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_SorajimaBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin SorajimaBoss"
+        },
+        {
+            "id": "Sub_TowerBossRejoin_VikingBoss",
+            "type": "Sub",
+            "name": "Sub TowerBossRejoin VikingBoss"
         },
         {
             "id": "Sub_YakushimaBoss002",

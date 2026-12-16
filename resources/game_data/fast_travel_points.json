@@ -550,7 +550,7 @@
         "y": -173600.95,
         "z": 934.47943,
         "id": "FTPoint116",
-        "localized_name": "Sakurajima: West Coast"
+        "localized_name": "Sakurajima - West Coast"
     },
     "15BD61D9481EE7F63CB32BB4E10A05CA": {
         "x": -131353.92,
@@ -1066,63 +1066,63 @@
     "47E04FF245A4FB6F4E1E9C864ED8F2B0": {
         "x": 564135.0,
         "y": -574054.25,
-        "z": 37021.555,
+        "z": 36813.105,
         "id": "WatchTower_WorldTree_1",
         "localized_name": "Dusty Ravine Watchtower"
     },
     "A9213E6E425F2F696D8B3EB19AA547FE": {
         "x": 508240.53,
         "y": -696869.5,
-        "z": 39688.38,
+        "z": 39503.85,
         "id": "WatchTower_WorldTree_2",
         "localized_name": "Gilded City Ruins Watchtower"
     },
     "D8C1A86541DACA78B1250AB9B85B7E67": {
         "x": -197246.98,
         "y": 140509.75,
-        "z": 9963.954,
+        "z": 9767.687,
         "id": "WatchTower_3",
         "localized_name": "Crescent Moon Shore Watchtower"
     },
     "0C0AF9F34C0491BCAD80B1BF355B9A98": {
         "x": -194570.64,
         "y": 14375.1,
-        "z": 17213.0,
+        "z": 17068.637,
         "id": "WatchTower_11",
         "localized_name": "Deep Bamboo Thicket Watchtower"
     },
     "3BF1495E406AD5F437DA5AA2134954A2": {
         "x": -440660.47,
         "y": -159426.78,
-        "z": 15264.548,
+        "z": 15127.694,
         "id": "WatchTower_15",
         "localized_name": "Dry Sandy Beach Watchtower"
     },
     "FD235A5B4F02CD76312A459D77398CA6": {
         "x": -809414.25,
         "y": 23955.219,
-        "z": 48140.3,
+        "z": 47985.81,
         "id": "WatchTower_22",
         "localized_name": "Sunreach Watchtower"
     },
     "11E3E3C44F040B34E3809CB69CD87435": {
         "x": -348065.06,
         "y": 151660.97,
-        "z": 11552.678,
+        "z": 11346.958,
         "id": "WatchTower_1",
         "localized_name": "Windswept Island Watchtower"
     },
     "58A29B814E069D61EC75B1A6E9658FC1": {
-        "x": -192413.88,
+        "x": -192367.55,
         "y": 393187.28,
-        "z": 11260.543,
+        "z": 11136.521,
         "id": "WatchTower_2",
         "localized_name": "Eastern Wild Island Watchtower"
     },
     "CCCD29E444CEB548D5B5E589DAF086F2": {
         "x": -30426.688,
         "y": 364547.25,
-        "z": 9125.222,
+        "z": 8995.907,
         "id": "WatchTower_4",
         "localized_name": "Searing Dunes Watchtower"
     },
@@ -1134,86 +1134,86 @@
         "localized_name": "Sandstone Plateau Watchtower"
     },
     "DEE0F8BB4609C83285CE6CA80B84B679": {
-        "x": -169159.0,
-        "y": 251231.89,
-        "z": 18801.836,
+        "x": -168866.02,
+        "y": 251158.92,
+        "z": 18727.805,
         "id": "WatchTower_6",
         "localized_name": "Verdant Stream Watchtower"
     },
     "E9FC08444BFE7E3EE6E06F84AC8688EC": {
-        "x": -26445.188,
-        "y": 140098.22,
-        "z": 24138.191,
+        "x": -26484.387,
+        "y": 140188.4,
+        "z": 24159.111,
         "id": "WatchTower_7",
         "localized_name": "Icy Weasel Hill Watchtower"
     },
     "84D48EA34666191781868E809ACBCBCE": {
         "x": 80120.2,
         "y": 21277.258,
-        "z": 33828.99,
+        "z": 33711.83,
         "id": "WatchTower_8",
         "localized_name": "Astral Mountains Garden Watchtower"
     },
     "EDE1AB2C44B1846879BB789C3951B2F7": {
         "x": -291317.66,
         "y": 50195.65,
-        "z": 14675.524,
+        "z": 14579.381,
         "id": "WatchTower_9",
         "localized_name": "Bamboo Groves Watchtower"
     },
     "4C204C3842EAB210A7A9DA9D2CF9CBBE": {
         "x": -428372.0,
         "y": 81104.96,
-        "z": 2593.4348,
+        "z": 2372.7056,
         "id": "WatchTower_10",
         "localized_name": "Sea Breeze Archipelago Watchtower"
     },
     "F46296FF4274FEDBF32DC5957835A18A": {
         "x": -49811.684,
         "y": -104909.195,
-        "z": 6064.368,
+        "z": 5855.371,
         "id": "WatchTower_12",
         "localized_name": "Sakurajima Watchtower"
     },
     "E8351DF348B268672F0A219840C6BE47": {
         "x": -364381.7,
         "y": -55619.266,
-        "z": 21182.738,
+        "z": 21198.166,
         "id": "WatchTower_13",
         "localized_name": "Scorched Obsidian Watchtower"
     },
     "6948B7914C8D1701DB7F4081E4D970E5": {
         "x": -627561.25,
         "y": -208730.97,
-        "z": 20437.008,
+        "z": 20273.447,
         "id": "WatchTower_18",
         "localized_name": "Burning Fault Watchtower"
     },
     "5FA6EB494384E4134BAA589F02A580DC": {
         "x": -784793.9,
         "y": -354726.72,
-        "z": 19680.756,
+        "z": 19487.943,
         "id": "WatchTower_20",
         "localized_name": "Frozen Coral Hill Watchtower"
     },
     "328BCAC94E01988D944C4F85D49E457C": {
         "x": -741294.8,
-        "y": -283378.06,
-        "z": 31715.244,
+        "y": -283415.0,
+        "z": 31525.865,
         "id": "WatchTower_17",
         "localized_name": "Loess Plains Watchtower"
     },
     "C5E2ABA14A8F6D35EF4A81AD47EC19C9": {
         "x": -629186.6,
         "y": -425621.62,
-        "z": 29177.29,
+        "z": 29000.318,
         "id": "WatchTower_19",
         "localized_name": "Scorched Plateau Watchtower"
     },
     "479A228C4032AAF144B3808E753E1690": {
         "x": -634614.8,
         "y": -310380.88,
-        "z": 34943.29,
+        "z": 34748.66,
         "id": "WatchTower_21",
         "localized_name": "Arid Wasteland Watchtower"
     }

@@ -372,8 +372,8 @@
             "build_exp_rate": 21.76,
             "required_energy_type": "EPalEnergyType::Electric",
             "consume_energy_speed": 2000.0,
-            "material_type": "EPalMapObjectMaterialType::Wood",
-            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
             "hp": 100000,
             "defense": 4,
             "belongs_to_base": true,
@@ -468,6 +468,38 @@
             "deterioration_damage": 3.0,
             "install_max_per_base": 0,
             "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Ancient Diagonal Fence",
+            "asset": "Ancient_DiagonalFence",
+            "icon": "/icons/structures/T_icon_buildObject_Ancient_DiagonalFence.webp",
+            "description": "Fencing built on foundations and roofs for keeping out intruders. \r\nRecreates the architectural style of ancient civilizations.",
+            "type_a": "EPalBuildObjectTypeA::Foundation",
+            "type_b": "EPalBuildObjectTypeB::Found_Basic",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ancient",
+            "type_a_display": "",
+            "required_work_amount": 0.0,
+            "materials": [
+                {
+                    "id": "SkyislandIngot",
+                    "count": 2
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 0.0,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 4000,
+            "defense": 3,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.16,
+            "install_max_per_base": 0,
+            "is_paintable": true,
             "blueprint_item_id": "None"
         },
         {
@@ -570,7 +602,7 @@
             "name": "Ancient Pal Bed",
             "asset": "Ancient_MedicalPalBed",
             "icon": "/icons/structures/T_icon_buildObject_Ancient_MedicalPalBed.webp",
-            "description": "An ultimate Pal Bed made from ancient recovery pod with soft matress.\r\nIt offers one of the highest SAN recovery rates of all Pal beds, quickly relieving fatigue.\r\nIt is the same size as a Large Pal Bed, allowing large Pals to rest comfortably.",
+            "description": "A top-quality Pal Bed made from an ancient healing pod lined with soft bedding.\r\nIt offers one of the highest recovery rates of all Pal Beds and also restores SAN.\r\nIt is the same size as a Large Pal Bed, allowing large Pals to rest comfortably.",
             "type_a": "EPalBuildObjectTypeA::Infrastructure",
             "type_b": "EPalBuildObjectTypeB::Other",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Bed",
@@ -1634,7 +1666,7 @@
             "name": "High Quality Monitoring Stand",
             "asset": "BaseCampWorkHard02",
             "icon": "/icons/structures/T_icon_buildObject_BaseCampWorkHard02.webp",
-            "description": "A refined monitoring station with improved materials and structure.\r\nIn addition to being able to issue work orders, the system also lowers the SAN cost for Pals working at the base. \r\nWorking conditions are slightly improved, making Pals less likely to become dissatisfied.",
+            "description": "A refined monitoring stand with improved materials and structure.\r\nIn addition to being able to issue work orders, the system also lowers the SAN cost for Pals working at the base. \r\nWorking conditions are slightly improved, making Pals less likely to become dissatisfied.",
             "type_a": "EPalBuildObjectTypeA::Pal",
             "type_b": "EPalBuildObjectTypeB::Infra_Environment",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalManagement",
@@ -1670,7 +1702,7 @@
             "name": "Ancient Monitoring Stand",
             "asset": "BaseCampWorkHard03",
             "icon": "/icons/structures/T_icon_buildObject_BaseCampWorkHard03.webp",
-            "description": "A monitoring station based on ancient technology, embedded with Red Paldium.\r\nIt issues commands across the entire base through a holographic interface, reducing SAN depletion in Pals.\r\nA special wavelength surrounds the base, keeping Pals calm even in harsh working environments.",
+            "description": "A monitoring stand based on ancient technology, embedded with Red Paldium.\r\nIt issues commands across the entire base through a holographic interface, reducing SAN depletion in Pals.\r\nA special wavelength surrounds the base, keeping Pals calm even in harsh working environments.",
             "type_a": "EPalBuildObjectTypeA::Pal",
             "type_b": "EPalBuildObjectTypeB::Infra_Environment",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalManagement",
@@ -1886,6 +1918,38 @@
             "defense": 2,
             "belongs_to_base": true,
             "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Necromus Statue",
+            "asset": "BlackCentaurStatue",
+            "icon": "/icons/structures/T_icon_buildObject_BlackCentaurStatue.webp",
+            "description": "Decorative Necromus statue.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Stone",
+                    "count": 100
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+            "hp": 3000,
+            "defense": 4,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.12,
             "install_max_per_base": 0,
             "is_paintable": false,
             "blueprint_item_id": "None"
@@ -2115,6 +2179,38 @@
             "install_max_per_base": 0,
             "is_paintable": false,
             "blueprint_item_id": ""
+        },
+        {
+            "name": "Schematics",
+            "asset": "BlueprintDecoration",
+            "icon": "/icons/structures/T_icon_buildObject_BlueprintDecoration.webp",
+            "description": "Decorative schematics.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Fiber",
+                    "count": 3
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
         },
         {
             "name": "Bonsai",
@@ -2538,6 +2634,74 @@
             "install_max_per_base": 0,
             "is_paintable": false,
             "blueprint_item_id": "Blueprint_CandleStand"
+        },
+        {
+            "name": "Decorative Cannon",
+            "asset": "CannonDecoration",
+            "icon": "/icons/structures/T_icon_buildObject_CannonDecoration.webp",
+            "description": "A faithful replication of a cannon.\r\nFor decoration only–will not fire.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 6000.0,
+            "materials": [
+                {
+                    "id": "CopperIngot",
+                    "count": 3
+                },
+                {
+                    "id": "Wood",
+                    "count": 5
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.95,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Cart",
+            "asset": "CartDecoration",
+            "icon": "/icons/structures/T_icon_buildObject_CartDecoration.webp",
+            "description": "Decorative cart.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 4000.0,
+            "materials": [
+                {
+                    "id": "Wood",
+                    "count": 15
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.49,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
         },
         {
             "name": "Witch Cauldron",
@@ -3604,7 +3768,7 @@
             "blueprint_item_id": "None"
         },
         {
-            "name": "Hexolite Quartz Mine",
+            "name": "Hexolite Quartz Quarry",
             "asset": "CrystalPit",
             "icon": "/icons/structures/T_icon_buildObject_CrystalPit.webp",
             "description": "Facility for producing Hexolite Quartzs. \r\nDigging Hexolite Quartzs is grueling physical work. \r\nLeave it to a Pal that is good at mining.",
@@ -3647,7 +3811,7 @@
             "name": "Antique Curtain",
             "asset": "Curtain01_Wall_Stone",
             "icon": "/icons/structures/T_icon_buildObject_Curtain01_Wall_Stone.webp",
-            "description": "Decorative antique curtain.\r\nCan be placed on walls.",
+            "description": "Decorative antique curtain.\r\nCan be placed on a wall.",
             "type_a": "EPalBuildObjectTypeA::Furniture",
             "type_b": "EPalBuildObjectTypeB::Infra_Environment",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WallDecoration",
@@ -5350,6 +5514,42 @@
             "install_max_per_base": 0,
             "is_paintable": false,
             "blueprint_item_id": ""
+        },
+        {
+            "name": "Great Eagle Statue Replica",
+            "asset": "EagleStatueReplica",
+            "icon": "/icons/structures/T_icon_buildObject_EagleStatueReplica.webp",
+            "description": "A faithful replication of a Great Eagle Statue.\r\nFor decoration only–does not enable fast travel.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "StealIngot",
+                    "count": 50
+                },
+                {
+                    "id": "Stone",
+                    "count": 50
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::None",
+            "hp": 3000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.12,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
         },
         {
             "name": "Electric Cooler",
@@ -16673,6 +16873,50 @@
             "blueprint_item_id": "None"
         },
         {
+            "name": "Pal Expedition Station (Transmission Type)",
+            "asset": "ExpeditionAncient",
+            "icon": "/icons/structures/T_icon_buildObject_ExpeditionAncient.webp",
+            "description": "A facility that allows Pals to be sent on expeditions to places like dungeons.\r\nThe successful implementation of an ancient warp device has resulted in a smaller facility and increased rewards.",
+            "type_a": "EPalBuildObjectTypeA::Pal",
+            "type_b": "EPalBuildObjectTypeB::Other",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalManagement",
+            "type_a_display": "Pal",
+            "required_work_amount": 50000.0,
+            "materials": [
+                {
+                    "id": "MachineParts2",
+                    "count": 15
+                },
+                {
+                    "id": "Polymer",
+                    "count": 15
+                },
+                {
+                    "id": "Pal_crystal_S",
+                    "count": 50
+                },
+                {
+                    "id": "PalCrystal_Ex",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 6.94,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+            "hp": 4000,
+            "defense": 6,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.16,
+            "install_max_per_base": 1,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
             "name": "Factory_Comfortable_01",
             "asset": "Factory_Comfortable_01",
             "icon": "/icons/structures/T_icon_buildObject_Factory_Comfortable_01.webp",
@@ -18887,6 +19131,907 @@
             "blueprint_item_id": "None"
         },
         {
+            "name": "Common Egg Model",
+            "asset": "Furniture_PalEgg",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg.webp",
+            "description": "A perfect model of a Common Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalEggDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Egg",
+                    "count": 5
+                },
+                {
+                    "id": "Fiber",
+                    "count": 5
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Dark Egg Model",
+            "asset": "Furniture_PalEgg_Dark",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg_Dark.webp",
+            "description": "A perfect model of a Dark Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalEggDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Egg",
+                    "count": 5
+                },
+                {
+                    "id": "Fiber",
+                    "count": 5
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Dragon Egg Model",
+            "asset": "Furniture_PalEgg_Dragon",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg_Dragon.webp",
+            "description": "A perfect model of a Dragon Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalEggDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Egg",
+                    "count": 5
+                },
+                {
+                    "id": "Fiber",
+                    "count": 5
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Rocky Egg Model",
+            "asset": "Furniture_PalEgg_Earth",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg_Earth.webp",
+            "description": "A perfect model of a Rocky Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalEggDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Egg",
+                    "count": 5
+                },
+                {
+                    "id": "Fiber",
+                    "count": 5
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Electric Egg Model",
+            "asset": "Furniture_PalEgg_Electricity",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg_Electricity.webp",
+            "description": "A perfect model of an Electric Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalEggDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Egg",
+                    "count": 5
+                },
+                {
+                    "id": "Fiber",
+                    "count": 5
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Scorching Egg Model",
+            "asset": "Furniture_PalEgg_Fire",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg_Fire.webp",
+            "description": "A perfect model of a Scorching Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalEggDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Egg",
+                    "count": 5
+                },
+                {
+                    "id": "Fiber",
+                    "count": 5
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Frozen Egg Model",
+            "asset": "Furniture_PalEgg_Ice",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg_Ice.webp",
+            "description": "A perfect model of a Frozen Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalEggDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Egg",
+                    "count": 5
+                },
+                {
+                    "id": "Fiber",
+                    "count": 5
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Verdant Egg Model",
+            "asset": "Furniture_PalEgg_Leaf",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg_Leaf.webp",
+            "description": "A perfect model of a Verdant Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalEggDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Egg",
+                    "count": 5
+                },
+                {
+                    "id": "Fiber",
+                    "count": 5
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Mutated Egg Model",
+            "asset": "Furniture_PalEgg_Mutation",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg_Mutation.webp",
+            "description": "A perfect model of a Mutated Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "",
+            "type_b": "",
+            "type_ui_display": "",
+            "type_a_display": "",
+            "required_work_amount": 0.0,
+            "materials": [],
+            "rank": 0,
+            "build_capacity": 0,
+            "asset_value": 0,
+            "build_exp_rate": 0.0,
+            "required_energy_type": "",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": ""
+        },
+        {
+            "name": "Radiant Mutated Egg Model",
+            "asset": "Furniture_PalEgg_SpecialMutation",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg_SpecialMutation.webp",
+            "description": "A perfect model of a Radiant Mutated Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "",
+            "type_b": "",
+            "type_ui_display": "",
+            "type_a_display": "",
+            "required_work_amount": 0.0,
+            "materials": [],
+            "rank": 0,
+            "build_capacity": 0,
+            "asset_value": 0,
+            "build_exp_rate": 0.0,
+            "required_energy_type": "",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": ""
+        },
+        {
+            "name": "Damp Egg Model",
+            "asset": "Furniture_PalEgg_Water",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg_Water.webp",
+            "description": "A perfect model of a Damp Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalEggDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Egg",
+                    "count": 5
+                },
+                {
+                    "id": "Fiber",
+                    "count": 5
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Ominous Egg Model",
+            "asset": "Furniture_PalEgg_WorldTree",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg_WorldTree.webp",
+            "description": "A perfect model of an Ominous Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "",
+            "type_b": "",
+            "type_ui_display": "",
+            "type_a_display": "",
+            "required_work_amount": 0.0,
+            "materials": [],
+            "rank": 0,
+            "build_capacity": 0,
+            "asset_value": 0,
+            "build_exp_rate": 0.0,
+            "required_energy_type": "",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": ""
+        },
+        {
+            "name": "Astralym Egg Model",
+            "asset": "Furniture_PalEgg_WorldTreeDragon",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalEgg_WorldTreeDragon.webp",
+            "description": "A perfect model of an Astralym Egg.\r\nFor decoration only–cannot be used to hatch Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::PalEggDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Egg",
+                    "count": 5
+                },
+                {
+                    "id": "Fiber",
+                    "count": 5
+                },
+                {
+                    "id": "WorldTreeIngot",
+                    "count": 1
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "Blueprint_Furniture_PalEgg_WorldTreeDragon"
+        },
+        {
+            "name": "Pal Sphere Model",
+            "asset": "Furniture_PalSphere",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalSphere.webp",
+            "description": "A faithful replication of a Pal Sphere.\r\nFor decoration only–cannot be used to capture Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::SphereDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Pal_crystal_S",
+                    "count": 1
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Sol Sphere Model",
+            "asset": "Furniture_PalSphere_Ancient1",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalSphere_Ancient1.webp",
+            "description": "A faithful replication of a Sol Sphere.\r\nFor decoration only–cannot be used to capture Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::SphereDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Pal_crystal_S",
+                    "count": 30
+                },
+                {
+                    "id": "SkyislandIngot",
+                    "count": 2
+                },
+                {
+                    "id": "Wood_Fine",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Ancient Sphere Model",
+            "asset": "Furniture_PalSphere_Ancient2",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalSphere_Ancient2.webp",
+            "description": "A faithful replication of an Ancient Sphere.\r\nFor decoration only–cannot be used to capture Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::SphereDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Pal_crystal_S",
+                    "count": 30
+                },
+                {
+                    "id": "WorldTreeIngot",
+                    "count": 6
+                },
+                {
+                    "id": "Wood_WorldTree",
+                    "count": 3
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Exotic Sphere Model",
+            "asset": "Furniture_PalSphere_Exotic",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalSphere_Exotic.webp",
+            "description": "A faithful replication of an Exotic Sphere.\r\nFor decoration only–cannot be used to capture Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::SphereDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Pal_crystal_S",
+                    "count": 15
+                },
+                {
+                    "id": "Plastic",
+                    "count": 1
+                },
+                {
+                    "id": "Wood_Fine",
+                    "count": 10
+                },
+                {
+                    "id": "StainlessSteel",
+                    "count": 1
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Giga Sphere Model",
+            "asset": "Furniture_PalSphere_Giga",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalSphere_Giga.webp",
+            "description": "A faithful replication of a Giga Sphere.\r\nFor decoration only–cannot be used to capture Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::SphereDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Pal_crystal_S",
+                    "count": 2
+                },
+                {
+                    "id": "CopperIngot",
+                    "count": 2
+                },
+                {
+                    "id": "Wood",
+                    "count": 5
+                },
+                {
+                    "id": "Stone",
+                    "count": 5
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Legendary Sphere Model",
+            "asset": "Furniture_PalSphere_Legend",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalSphere_Legend.webp",
+            "description": "A faithful replication of a Legendary Sphere.\r\nFor decoration only–cannot be used to capture Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::SphereDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Pal_crystal_S",
+                    "count": 5
+                },
+                {
+                    "id": "StealIngot",
+                    "count": 3
+                },
+                {
+                    "id": "Wood_Fine",
+                    "count": 3
+                },
+                {
+                    "id": "Stone",
+                    "count": 20
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Ultra Sphere Model",
+            "asset": "Furniture_PalSphere_Master",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalSphere_Master.webp",
+            "description": "A faithful replication of a Ultra Sphere.\r\nFor decoration only–cannot be used to capture Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::SphereDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Pal_crystal_S",
+                    "count": 5
+                },
+                {
+                    "id": "IronIngot",
+                    "count": 3
+                },
+                {
+                    "id": "Wood",
+                    "count": 10
+                },
+                {
+                    "id": "Stone",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Mega Sphere Model",
+            "asset": "Furniture_PalSphere_Mega",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalSphere_Mega.webp",
+            "description": "A faithful replication of a Mega Sphere.\r\nFor decoration only–cannot be used to capture Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::SphereDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Pal_crystal_S",
+                    "count": 1
+                },
+                {
+                    "id": "CopperIngot",
+                    "count": 1
+                },
+                {
+                    "id": "Wood",
+                    "count": 3
+                },
+                {
+                    "id": "Stone",
+                    "count": 3
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Hyper Sphere Model",
+            "asset": "Furniture_PalSphere_Tera",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalSphere_Tera.webp",
+            "description": "A faithful replication of a Hyper Sphere.\r\nFor decoration only–cannot be used to capture Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::SphereDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Pal_crystal_S",
+                    "count": 3
+                },
+                {
+                    "id": "CopperIngot",
+                    "count": 3
+                },
+                {
+                    "id": "Wood",
+                    "count": 8
+                },
+                {
+                    "id": "Stone",
+                    "count": 8
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Ultimate Sphere Model",
+            "asset": "Furniture_PalSphere_Ultimate",
+            "icon": "/icons/structures/T_icon_buildObject_Furniture_PalSphere_Ultimate.webp",
+            "description": "A faithful replication of an Ultimate Sphere.\r\nFor decoration only–cannot be used to capture Pals.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::SphereDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "Pal_crystal_S",
+                    "count": 10
+                },
+                {
+                    "id": "StealIngot",
+                    "count": 5
+                },
+                {
+                    "id": "Wood_Fine",
+                    "count": 10
+                },
+                {
+                    "id": "Plastic",
+                    "count": 1
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Rayne Syndicate Tent",
+            "asset": "GangTent",
+            "icon": "/icons/structures/T_icon_buildObject_GangTent.webp",
+            "description": "Decorative Rayne Syndicate tent.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Wood",
+                    "count": 10
+                },
+                {
+                    "id": "Cloth",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
             "name": "Garbage Bag",
             "asset": "GarbageBag_Iron",
             "icon": "/icons/structures/T_icon_buildObject_GarbageBag_Iron.webp",
@@ -18927,10 +20072,78 @@
             "blueprint_item_id": "None"
         },
         {
+            "name": "Gas Tank",
+            "asset": "GasTankDecoration",
+            "icon": "/icons/structures/T_icon_buildObject_GasTankDecoration.webp",
+            "description": "Decorative Gas Tank.\r\nWill not explode, even if struck.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 8000.0,
+            "materials": [
+                {
+                    "id": "CopperIngot",
+                    "count": 20
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 3.32,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Glass Diagonal Fence",
+            "asset": "Glass_DiagonalFence",
+            "icon": "/icons/structures/T_icon_buildObject_Glass_DiagonalFence.webp",
+            "description": "Fence built on foundations or roofs to prevent falls. \r\nMade of industrial-strength glass, it is extremely durable.",
+            "type_a": "EPalBuildObjectTypeA::Foundation",
+            "type_b": "EPalBuildObjectTypeB::Found_Basic",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
+            "type_a_display": "",
+            "required_work_amount": 0.0,
+            "materials": [
+                {
+                    "id": "Stone",
+                    "count": 3
+                },
+                {
+                    "id": "Pal_crystal_S",
+                    "count": 1
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 0.0,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": true,
+            "blueprint_item_id": "None"
+        },
+        {
             "name": "Glass Diagonal Wall",
             "asset": "Glass_DiagonalWall",
             "icon": "/icons/structures/T_icon_buildObject_Glass_DiagonalWall.webp",
-            "description": "An angled wall built on triangular foundations for keeping out intruders.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "An angled wall built on triangular foundations for keeping out intruders.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -18966,7 +20179,7 @@
             "name": "Glass Wall and Door",
             "asset": "Glass_DoorWall",
             "icon": "/icons/structures/T_icon_buildObject_Glass_DoorWall.webp",
-            "description": "Door built on a foundation. Becomes an entrance.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "Door built on a foundation. Becomes an entrance.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19002,7 +20215,7 @@
             "name": "Glass Fence",
             "asset": "Glass_Fence",
             "icon": "/icons/structures/T_icon_buildObject_Glass_Fence.webp",
-            "description": "Fence built on foundations or roofs to prevent falls. \r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "Fence built on foundations or roofs to prevent falls. \r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19038,7 +20251,7 @@
             "name": "Glass Pillar",
             "asset": "Glass_Pillars",
             "icon": "/icons/structures/T_icon_buildObject_Glass_pillar.webp",
-            "description": "Column for structural support.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "Column for structural support.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "",
             "type_b": "",
             "type_ui_display": "",
@@ -19065,7 +20278,7 @@
             "name": "Glass Pyramid Roof",
             "asset": "Glass_PyramidRoof",
             "icon": "/icons/structures/T_icon_buildObject_Glass_PyramidRoof.webp",
-            "description": "A pyramidal roof built on top of walls to keep out the rain and wind.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "A pyramidal roof built on top of walls to keep out the rain and wind.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19101,7 +20314,7 @@
             "name": "Glass Slanted Roof",
             "asset": "Glass_SlantedRoof",
             "icon": "/icons/structures/T_icon_buildObject_Glass_SlantedRoof.webp",
-            "description": "Slanted roof built on top of walls to keep out the rain and wind.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "Slanted roof built on top of walls to keep out the rain and wind.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19137,7 +20350,7 @@
             "name": "Glass Slanted Triangular Roof",
             "asset": "Glass_SlopedRoofCorner",
             "icon": "/icons/structures/T_icon_buildObject_Glass_SlopedRoofCorner.webp",
-            "description": "A slanted triangular roof built on top of diagonal walls to keep out the rain and wind.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "A slanted triangular roof built on top of diagonal walls to keep out the rain and wind.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19173,7 +20386,7 @@
             "name": "Glass Slanted Corner Roof (Inverted)",
             "asset": "Glass_SlopedRoofCornerReverse",
             "icon": "/icons/structures/T_icon_buildObject_Glass_SlopedRoofCornerReverse.webp",
-            "description": "An inverted slanted triangular roof built on top of walls to keep out the rain and wind. \r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "An inverted slanted triangular roof built on top of walls to keep out the rain and wind. \r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19209,7 +20422,7 @@
             "name": "Glass Triangular Foundation",
             "asset": "Glass_TriangleFoundation",
             "icon": "/icons/structures/T_icon_buildObject_Glass_TriangleFoundation.webp",
-            "description": "A triangular foundation for building walls or facilities on.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "A triangular foundation for building walls or facilities on.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19245,7 +20458,7 @@
             "name": "Glass Triangular Roof",
             "asset": "Glass_TriangleRoof",
             "icon": "/icons/structures/T_icon_buildObject_Glass_TriangleRoof.webp",
-            "description": "A triangular roof built on top of walls to keep out the rain and wind.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "A triangular roof built on top of walls to keep out the rain and wind.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19281,7 +20494,7 @@
             "name": "Glass Corner Roof",
             "asset": "Glass_TriangleStairsCorner",
             "icon": "/icons/structures/T_icon_buildObject_Glass_TriangleStairsCorner.webp",
-            "description": "A corner roof built on top of walls to keep out the rain and wind.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "A corner roof built on top of walls to keep out the rain and wind.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19317,7 +20530,7 @@
             "name": "Glass Triangular Wall",
             "asset": "Glass_TriangleWall",
             "icon": "/icons/structures/T_icon_buildObject_Glass_TriangleWall.webp",
-            "description": "Triangular wall built on a foundation for keeping out intruders.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "Triangular wall built on a foundation for keeping out intruders.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19353,7 +20566,7 @@
             "name": "Glass Triangular Wall (Inverted)",
             "asset": "Glass_TriangleWallReverse",
             "icon": "/icons/structures/T_icon_buildObject_Glass_TriangleWallReverse.webp",
-            "description": "An inverted triangular wall built on a foundation for keeping out intruders.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "An inverted triangular wall built on a foundation for keeping out intruders.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19389,7 +20602,7 @@
             "name": "Glass Pal Passage Entrance",
             "asset": "Glass_WallGate",
             "icon": "/icons/structures/T_icon_buildObject_Glass_WallGate.webp",
-            "description": "An entrance to a Pal passage built on a foundation.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "An entrance to a Pal passage built on a foundation.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19425,7 +20638,7 @@
             "name": "Glass Wall and Window",
             "asset": "Glass_WindowWall",
             "icon": "/icons/structures/T_icon_buildObject_Glass_WindowWall.webp",
-            "description": "Wall with windows, built on foundations for keeping out intruders.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "Wall with windows, built on foundations for keeping out intruders.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19461,7 +20674,7 @@
             "name": "Glass Foundation",
             "asset": "Glass_foundation",
             "icon": "/icons/structures/T_icon_buildObject_Glass_foundation.webp",
-            "description": "A foundation for building walls or facilities on.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "A foundation for building walls or facilities on.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19497,7 +20710,7 @@
             "name": "Glass_pillars",
             "asset": "Glass_pillars",
             "icon": "/icons/structures/T_icon_buildObject_Glass_pillar.webp",
-            "description": "Column for structural support.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "Column for structural support.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19533,7 +20746,7 @@
             "name": "Glass Roof",
             "asset": "Glass_roof",
             "icon": "/icons/structures/T_icon_buildObject_Glass_roof.webp",
-            "description": "A roof built on top of walls to keep out the rain and wind.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "A roof built on top of walls to keep out the rain and wind.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19569,7 +20782,7 @@
             "name": "Glass Stairs",
             "asset": "Glass_stair",
             "icon": "/icons/structures/T_icon_buildObject_Glass_stair.webp",
-            "description": "Stairs placed below a foundation or roof for climbing up.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "Stairs placed below a foundation or roof for climbing up.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19605,7 +20818,7 @@
             "name": "Glass Wall",
             "asset": "Glass_wall",
             "icon": "/icons/structures/T_icon_buildObject_Glass_wall.webp",
-            "description": "Walls built on foundations for keeping out intruders.\r\nMade of industrial-strength glass, it's quite sturdy.",
+            "description": "Walls built on foundations for keeping out intruders.\r\nMade of industrial-strength glass, it is extremely durable.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Glass",
@@ -19737,6 +20950,38 @@
             "build_capacity": 0,
             "asset_value": 1,
             "build_exp_rate": 3.64,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Fake Gold Bars",
+            "asset": "GoldBars",
+            "icon": "/icons/structures/T_icon_buildObject_GoldBars.webp",
+            "description": "Decorative gold bars.\r\nThese replicas have no monetary value.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 1000.0,
+            "materials": [
+                {
+                    "id": "CopperIngot",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.37,
             "required_energy_type": "EPalEnergyType::None",
             "consume_energy_speed": 0.0,
             "material_type": "EPalMapObjectMaterialType::Stone",
@@ -20252,6 +21497,70 @@
             "deterioration_damage": 0.16,
             "install_max_per_base": 0,
             "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Frostallion Noct Statue",
+            "asset": "IceHorse_DarkStatue",
+            "icon": "/icons/structures/T_icon_buildObject_IceHorse_DarkStatue.webp",
+            "description": "Decorative Frostallion Noct statue.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Stone",
+                    "count": 100
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+            "hp": 3000,
+            "defense": 4,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.12,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Metal Diagonal Fence",
+            "asset": "Iron_DiagonalFence",
+            "icon": "/icons/structures/T_icon_buildObject_Iron_DiagonalFence.webp",
+            "description": "Fence built on foundations or roofs to prevent falls. \r\nMade from metal, it is extremely durable.",
+            "type_a": "EPalBuildObjectTypeA::Foundation",
+            "type_b": "EPalBuildObjectTypeB::Found_Basic",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Metal",
+            "type_a_display": "",
+            "required_work_amount": 0.0,
+            "materials": [
+                {
+                    "id": "CopperIngot",
+                    "count": 3
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 0.0,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": true,
             "blueprint_item_id": "None"
         },
         {
@@ -20939,6 +22248,38 @@
             "blueprint_item_id": "None"
         },
         {
+            "name": "Japanese-Style Diagonal Fence",
+            "asset": "JapaneseStyle_DiagonalFence",
+            "icon": "/icons/structures/T_icon_buildObject_JapaneseStyle_DiagonalFence.webp",
+            "description": "Fence built on foundations or roofs to prevent falls. \r\nCan be used to create stylish Japanese-style architecture.",
+            "type_a": "EPalBuildObjectTypeA::Foundation",
+            "type_b": "EPalBuildObjectTypeB::Found_Basic",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::JapaneseStyle",
+            "type_a_display": "",
+            "required_work_amount": 0.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 5
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 0.0,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 500,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.02,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
             "name": "Japanese-Style Diagonal Wall",
             "asset": "JapaneseStyle_DiagonalWall",
             "icon": "/icons/structures/T_icon_buildObject_JapaneseStyle_DiagonalWall.webp",
@@ -21090,10 +22431,10 @@
             "consume_energy_speed": 0.0,
             "material_type": "EPalMapObjectMaterialType::Wood",
             "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
-            "hp": 2000,
+            "hp": 500,
             "defense": 2,
             "belongs_to_base": true,
-            "deterioration_damage": 0.08,
+            "deterioration_damage": 0.02,
             "install_max_per_base": 0,
             "is_paintable": false,
             "blueprint_item_id": "None"
@@ -21707,6 +23048,42 @@
             "blueprint_item_id": "None"
         },
         {
+            "name": "Japanese Umbrella",
+            "asset": "JapaneseUmbrella",
+            "icon": "/icons/structures/T_icon_buildObject_JapaneseUmbrella.webp",
+            "description": "Decorative Japanese Umbrella.\r\nPerfect for Japanese-style buildings.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 10
+                },
+                {
+                    "id": "Fiber",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
             "name": "Jetragon Statue",
             "asset": "JetDragonStatue",
             "icon": "/icons/structures/T_icon_buildObject_JetDragonStatue.webp",
@@ -21770,6 +23147,38 @@
             "defense": 2,
             "belongs_to_base": true,
             "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Panthalus Statue",
+            "asset": "KingWhaleStatue",
+            "icon": "/icons/structures/T_icon_buildObject_KingWhaleStatue.webp",
+            "description": "Decorative Panthalus statue.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Stone",
+                    "count": 100
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+            "hp": 3000,
+            "defense": 4,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.12,
             "install_max_per_base": 0,
             "is_paintable": false,
             "blueprint_item_id": "None"
@@ -22641,6 +24050,86 @@
             "defense": 2,
             "belongs_to_base": true,
             "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "ManganesePit",
+            "asset": "ManganesePit",
+            "icon": "/icons/structures/T_icon_unknown.webp",
+            "description": "",
+            "type_a": "EPalBuildObjectTypeA::Product",
+            "type_b": "EPalBuildObjectTypeB::Prod_Resource",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Deforest_Mining",
+            "type_a_display": "Production",
+            "required_work_amount": 50000.0,
+            "materials": [
+                {
+                    "id": "Stone",
+                    "count": 70
+                },
+                {
+                    "id": "ManganeseOre",
+                    "count": 100
+                },
+                {
+                    "id": "PalCrystal_Ex",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 6.94,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 10000,
+            "defense": 4,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.2,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Coralum Quarry",
+            "asset": "ManganesePit_2",
+            "icon": "/icons/structures/T_icon_buildObject_ManganesePit_2.webp",
+            "description": "Facility for producing Coralum Ore.\r\nDigging Coralum Ore is grueling physical work.\r\nLeave it to a Pal that is good at mining.",
+            "type_a": "EPalBuildObjectTypeA::Product",
+            "type_b": "EPalBuildObjectTypeB::Prod_Resource",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Deforest_Mining",
+            "type_a_display": "Production",
+            "required_work_amount": 50000.0,
+            "materials": [
+                {
+                    "id": "Stone",
+                    "count": 70
+                },
+                {
+                    "id": "ManganeseOre",
+                    "count": 100
+                },
+                {
+                    "id": "PalCrystal_Ex",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 6.94,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 10000,
+            "defense": 4,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.2,
             "install_max_per_base": 0,
             "is_paintable": false,
             "blueprint_item_id": "None"
@@ -23625,7 +25114,7 @@
             "name": "Antique Wall Mirror",
             "asset": "Mirror01_Wall_Stone",
             "icon": "/icons/structures/T_icon_buildObject_Mirror01_Wall_Stone.webp",
-            "description": "Decorative antique wall mirror.\r\nCan be placed on walls.",
+            "description": "Decorative antique wall mirror.\r\nCan be placed on a wall.",
             "type_a": "EPalBuildObjectTypeA::Furniture",
             "type_b": "EPalBuildObjectTypeB::Infra_Environment",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WallDecoration",
@@ -24096,6 +25585,42 @@
             "defense": 3,
             "belongs_to_base": true,
             "deterioration_damage": 0.15,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Tent",
+            "asset": "OpenTent",
+            "icon": "/icons/structures/T_icon_buildObject_OpenTent.webp",
+            "description": "Decorative tent.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 2000.0,
+            "materials": [
+                {
+                    "id": "Wood",
+                    "count": 10
+                },
+                {
+                    "id": "Cloth",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.86,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
             "install_max_per_base": 0,
             "is_paintable": false,
             "blueprint_item_id": "None"
@@ -24873,7 +26398,7 @@
             "blueprint_item_id": ""
         },
         {
-            "name": "Grotto Mushroom",
+            "name": "Cavern Mushroom",
             "asset": "PickupItem_CaveMushroom",
             "icon": "/icons/structures/T_icon_unknown.webp",
             "description": "",
@@ -24981,7 +26506,7 @@
             "blueprint_item_id": ""
         },
         {
-            "name": "Lumber",
+            "name": "Wood",
             "asset": "PickupItem_Log",
             "icon": "/icons/structures/T_icon_unknown.webp",
             "description": "",
@@ -25386,7 +26911,7 @@
             "blueprint_item_id": ""
         },
         {
-            "name": "Red Berry",
+            "name": "Red Berries",
             "asset": "PickupItem_RedBerry",
             "icon": "/icons/structures/T_icon_unknown.webp",
             "description": "",
@@ -25888,6 +27413,38 @@
             "blueprint_item_id": "None"
         },
         {
+            "name": "Neptilius Statue",
+            "asset": "PoseidonOrcaStatue",
+            "icon": "/icons/structures/T_icon_buildObject_PoseidonOrcaStatue.webp",
+            "description": "Decorative Neptilius statue.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Stone",
+                    "count": 100
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+            "hp": 3000,
+            "defense": 4,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.12,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
             "name": "Pure Quartz Quarry",
             "asset": "QuartzPit",
             "icon": "/icons/structures/T_icon_buildObject_QuartzPit.webp",
@@ -26279,6 +27836,38 @@
             "blueprint_item_id": "Blueprint_SF_Desk"
         },
         {
+            "name": "Clean Diagonal Fence",
+            "asset": "SF_DiagonalFence",
+            "icon": "/icons/structures/T_icon_buildObject_SF_DiagonalFence.webp",
+            "description": "Fence built on foundations or roofs to prevent falls. \r\nCan be used to create clean, futuristic architecture.",
+            "type_a": "EPalBuildObjectTypeA::Foundation",
+            "type_b": "EPalBuildObjectTypeB::Found_Basic",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Clean",
+            "type_a_display": "",
+            "required_work_amount": 0.0,
+            "materials": [
+                {
+                    "id": "Polymer",
+                    "count": 2
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 0.0,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": true,
+            "blueprint_item_id": "None"
+        },
+        {
             "name": "Clean Diagonal Wall",
             "asset": "SF_DiagonalWall",
             "icon": "/icons/structures/T_icon_buildObject_SF_DiagonalWall.webp",
@@ -26629,7 +28218,7 @@
             "name": "Clean Triangular Wall",
             "asset": "SF_TriangleWall",
             "icon": "/icons/structures/T_icon_buildObject_SF_TriangleWall.webp",
-            "description": "Triangular wall built on a foundation to keep out intruders. \r\nCan be used to create create clean, futuristic architecture.",
+            "description": "Triangular wall built on a foundation to keep out intruders. \r\nCan be used to create clean, futuristic architecture.",
             "type_a": "EPalBuildObjectTypeA::Foundation",
             "type_b": "EPalBuildObjectTypeB::Found_Basic",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Clean",
@@ -26879,6 +28468,38 @@
             "deterioration_damage": 0.02,
             "install_max_per_base": 0,
             "is_paintable": true,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Paladius Statue",
+            "asset": "SaintCentaurStatue",
+            "icon": "/icons/structures/T_icon_buildObject_SaintCentaurStatue.webp",
+            "description": "Decorative Paladius statue.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Stone",
+                    "count": 100
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+            "hp": 3000,
+            "defense": 4,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.12,
+            "install_max_per_base": 0,
+            "is_paintable": false,
             "blueprint_item_id": "None"
         },
         {
@@ -27153,7 +28774,7 @@
             "name": "Antique Wall Cabinet",
             "asset": "Shelf01_Wall_Stone",
             "icon": "/icons/structures/T_icon_buildObject_Shelf01_Wall_Stone.webp",
-            "description": "Antique cabinet for storing items.\r\nCan be placed on walls.",
+            "description": "Antique cabinet for storing items.\r\nCan be placed on a wall.",
             "type_a": "EPalBuildObjectTypeA::Storage",
             "type_b": "EPalBuildObjectTypeB::Infra_Environment",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::StorageFurniture",
@@ -27804,7 +29425,7 @@
             "name": "Emergency Exit Wall Sign",
             "asset": "SignExit_Wall_Iron",
             "icon": "/icons/structures/T_icon_buildObject_SignExit_Wall_Iron.webp",
-            "description": "Decorative emergency exit sign.\r\nCan be placed on walls.",
+            "description": "Decorative emergency exit sign.\r\nCan be placed on a wall.",
             "type_a": "EPalBuildObjectTypeA::Furniture",
             "type_b": "EPalBuildObjectTypeB::Infra_Environment",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WallDecoration",
@@ -28953,6 +30574,38 @@
             "blueprint_item_id": "None"
         },
         {
+            "name": "Stone Diagonal Fence",
+            "asset": "Stone_DiagonalFence",
+            "icon": "/icons/structures/T_icon_buildObject_Stone_DiagonalFence.webp",
+            "description": "Fence built on foundations or roofs to prevent falls. \r\nMade from stone, it is reasonably sturdy.",
+            "type_a": "EPalBuildObjectTypeA::Foundation",
+            "type_b": "EPalBuildObjectTypeB::Found_Basic",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Stone",
+            "type_a_display": "",
+            "required_work_amount": 0.0,
+            "materials": [
+                {
+                    "id": "Stone",
+                    "count": 3
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 0.0,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+            "hp": 1000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.04,
+            "install_max_per_base": 0,
+            "is_paintable": true,
+            "blueprint_item_id": "None"
+        },
+        {
             "name": "Stone Diagonal Wall",
             "asset": "Stone_DiagonalWall",
             "icon": "/icons/structures/T_icon_buildObject_Stone_DiagonalWall.webp",
@@ -29040,10 +30693,10 @@
             "consume_energy_speed": 0.0,
             "material_type": "EPalMapObjectMaterialType::Stone",
             "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
-            "hp": 2000,
+            "hp": 1000,
             "defense": 2,
             "belongs_to_base": true,
-            "deterioration_damage": 0.08,
+            "deterioration_damage": 0.04,
             "install_max_per_base": 0,
             "is_paintable": true,
             "blueprint_item_id": "None"
@@ -30856,6 +32509,38 @@
             "blueprint_item_id": ""
         },
         {
+            "name": "Torii",
+            "asset": "ToriiDecoration",
+            "icon": "/icons/structures/T_icon_buildObject_ToriiDecoration.webp",
+            "description": "Decorative traditional Japanese gate.\r\nPerfect for Japanese-style buildings.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 7000.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 30
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 3.15,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
             "name": "Stone Lantern",
             "asset": "Toro",
             "icon": "/icons/structures/T_icon_buildObject_Toro.webp",
@@ -32045,7 +33730,7 @@
             "name": "Wall Torch",
             "asset": "WallTorch",
             "icon": "/icons/structures/T_icon_buildObject_TorchHang.webp",
-            "description": "A light source that provides illumination to a base even at night.\r\nIt can be placed on walls.\r\nRequires a Fire Pal to light a flame.",
+            "description": "A light source that provides illumination to a base even at night.\r\nCan be placed on a wall.\r\nRequires a Fire Pal to light a flame.",
             "type_a": "EPalBuildObjectTypeA::Light",
             "type_b": "EPalBuildObjectTypeB::Infra_Environment",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WallHanging",
@@ -32081,7 +33766,7 @@
             "name": "Majestic Wall Torch",
             "asset": "WallTorch02",
             "icon": "/icons/structures/T_icon_buildObject_WallTorch02.webp",
-            "description": "An imposing torch lit by the Brothers of the Eternal Pyre and revered as sacred. \r\nIt can be placed on walls. Requires a Fire Pal to light a flame.",
+            "description": "An imposing torch lit by the Brothers of the Eternal Pyre and revered as sacred. \r\nCan be placed on a wall.\r\nRequires a Fire Pal to light a flame.",
             "type_a": "EPalBuildObjectTypeA::Light",
             "type_b": "EPalBuildObjectTypeB::Infra_Environment",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WallHanging",
@@ -32197,6 +33882,70 @@
             "install_max_per_base": 0,
             "is_paintable": false,
             "blueprint_item_id": ""
+        },
+        {
+            "name": "Weapon Mount (Flat)",
+            "asset": "WeaponDisplay_Floor",
+            "icon": "/icons/structures/T_icon_buildObject_WeaponDisplay_Floor.webp",
+            "description": "Display mount for weapons.\r\nCan be placed on a floor or table.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WeaponDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 2000.0,
+            "materials": [
+                {
+                    "id": "CopperIngot",
+                    "count": 1
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.86,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Weapon Mount (Wall)",
+            "asset": "WeaponDisplay_Wall",
+            "icon": "/icons/structures/T_icon_buildObject_WeaponDisplay_Wall.webp",
+            "description": "Display mount for weapons.\r\nCan be placed on a wall.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WeaponDisplay",
+            "type_a_display": "Furniture",
+            "required_work_amount": 2000.0,
+            "materials": [
+                {
+                    "id": "CopperIngot",
+                    "count": 1
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.86,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Copper",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
         },
         {
             "name": "WeaponFactoryBase",
@@ -32556,6 +34305,82 @@
             "blueprint_item_id": ""
         },
         {
+            "name": "Well",
+            "asset": "WellDecoration",
+            "icon": "/icons/structures/T_icon_buildObject_WellDecoration.webp",
+            "description": "Decorative well.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 4000.0,
+            "materials": [
+                {
+                    "id": "Stone",
+                    "count": 10
+                },
+                {
+                    "id": "Wood",
+                    "count": 10
+                },
+                {
+                    "id": "PalFluid",
+                    "count": 3
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.49,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::None",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Echoing Shrine Replica",
+            "asset": "WhaleShrineReplica",
+            "icon": "/icons/structures/T_icon_buildObject_WhaleShrineReplica.webp",
+            "description": "A decorative replica of an Echoing Shrine.\r\nNothing will happen if you touch it.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "SkyislandIngot",
+                    "count": 30
+                },
+                {
+                    "id": "Stone",
+                    "count": 50
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::None",
+            "hp": 3000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.12,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
             "name": "Wire Fence",
             "asset": "Wire_Fence",
             "icon": "/icons/structures/T_icon_buildObject_Wire_Fence.webp",
@@ -32680,6 +34505,38 @@
             "install_max_per_base": 0,
             "is_paintable": false,
             "blueprint_item_id": ""
+        },
+        {
+            "name": "Wooden Diagonal Fence",
+            "asset": "Wood_DiagonalFence",
+            "icon": "/icons/structures/T_icon_buildObject_Wood_DiagonalFence.webp",
+            "description": "Fence built on foundations or roofs to prevent falls. \r\nMade from wood, it breaks easily.",
+            "type_a": "EPalBuildObjectTypeA::Foundation",
+            "type_b": "EPalBuildObjectTypeB::Found_Basic",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Wood",
+            "type_a_display": "",
+            "required_work_amount": 0.0,
+            "materials": [
+                {
+                    "id": "Wood",
+                    "count": 3
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 0.0,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 500,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.02,
+            "install_max_per_base": 0,
+            "is_paintable": true,
+            "blueprint_item_id": "None"
         },
         {
             "name": "Wood_DoorWall",
@@ -33043,6 +34900,38 @@
             "install_max_per_base": 0,
             "is_paintable": false,
             "blueprint_item_id": "Blueprint_WoodenBarricade"
+        },
+        {
+            "name": "Small Wooden Boat",
+            "asset": "WoodenBoat01",
+            "icon": "/icons/structures/T_icon_buildObject_WoodenBoat01.webp",
+            "description": "Decorative small wooden boat.\r\nCan also be placed on water.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 4000.0,
+            "materials": [
+                {
+                    "id": "Wood",
+                    "count": 30
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.49,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
         },
         {
             "name": "Wooden Diagonal Wall",
@@ -33718,10 +35607,150 @@
             "blueprint_item_id": "None"
         },
         {
+            "name": "Large Gilded City Street Lamp",
+            "asset": "WorldTreeCurvedLamp",
+            "icon": "/icons/structures/T_icon_buildObject_WorldTreeCurvedLamp.webp",
+            "description": "A large Gilded City street lamp that provides illumination.\r\nRequires electricity to light.",
+            "type_a": "EPalBuildObjectTypeA::Light",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Freestanding",
+            "type_a_display": "",
+            "required_work_amount": 10000.0,
+            "materials": [
+                {
+                    "id": "WorldTreeIngot",
+                    "count": 20
+                },
+                {
+                    "id": "WorldTreeHolyWater",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 3.64,
+            "required_energy_type": "EPalEnergyType::Electric",
+            "consume_energy_speed": 10.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 4000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.16,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Astralym Statue",
+            "asset": "WorldTreeDragonStatue",
+            "icon": "/icons/structures/T_icon_buildObject_WorldTreeDragonStatue.webp",
+            "description": "Decorative Astralym statue.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Stone",
+                    "count": 100
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Stone",
+            "hp": 3000,
+            "defense": 4,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.12,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Gilded City Ceiling Lamp",
+            "asset": "WorldTreeHangingLamp",
+            "icon": "/icons/structures/T_icon_buildObject_WorldTreeHangingLamp.webp",
+            "description": "A Gilded City ceiling light that provides illumination.\r\nRequires electricity to light.\r\nCan be placed on ceilings.",
+            "type_a": "EPalBuildObjectTypeA::Light",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ceiling",
+            "type_a_display": "",
+            "required_work_amount": 7000.0,
+            "materials": [
+                {
+                    "id": "WorldTreeIngot",
+                    "count": 10
+                },
+                {
+                    "id": "WorldTreeHolyWater",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 3.15,
+            "required_energy_type": "EPalEnergyType::Electric",
+            "consume_energy_speed": 10.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Gilded City Street Lamp",
+            "asset": "WorldTreeLamppost",
+            "icon": "/icons/structures/T_icon_buildObject_WorldTreeLamppost.webp",
+            "description": "A Gilded City street lamp that provides illumination.\r\nRequires electricity to light.",
+            "type_a": "EPalBuildObjectTypeA::Light",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Freestanding",
+            "type_a_display": "",
+            "required_work_amount": 7000.0,
+            "materials": [
+                {
+                    "id": "WorldTreeIngot",
+                    "count": 10
+                },
+                {
+                    "id": "WorldTreeHolyWater",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 3.15,
+            "required_energy_type": "EPalEnergyType::Electric",
+            "consume_energy_speed": 10.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
             "name": "Moon Lord Statue",
             "asset": "YakushimaBoss002_Relic",
             "icon": "/icons/structures/T_icon_buildObject_YakushimaBoss002_Relic.webp",
-            "description": "[Tides of Terraria] \r\nA gleaming golden statue of the Moon Lord.\r\nProof of those strong enough to overcome a hopeless battle.",
+            "description": "[Tides of Terraria] \r\nA gleaming golden statue of Moon Lord.\r\nProof of those strong enough to overcome a hopeless battle.",
             "type_a": "EPalBuildObjectTypeA::Furniture",
             "type_b": "EPalBuildObjectTypeB::Infra_Environment",
             "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
@@ -33748,6 +35777,418 @@
             "install_max_per_base": 0,
             "is_paintable": false,
             "blueprint_item_id": "Blueprint_YakushimaBoss002_Relic"
+        },
+        {
+            "name": "Heroic Statue",
+            "asset": "YakushimaKnightStatue",
+            "icon": "/icons/structures/T_icon_buildObject_YakushimaKnightStatue.webp",
+            "description": "[Tides of Terraria]\r\nA statue of a hero clad in holy armor.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Ornament",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Stone",
+                    "count": 100
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Stone",
+            "material_sub_type": "EPalMapObjectMaterialSubType::None",
+            "hp": 4000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.16,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Giant Mushroom",
+            "asset": "YakushimaMushroom",
+            "icon": "/icons/structures/T_icon_buildObject_YakushimaMushroom.webp",
+            "description": "[Tides of Terraria]\r\nA realistic replication of a gigantic mushroom.\r\nFor decoration only–cannot be harvested for materials.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Houseplants",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "PoisonMushroom",
+                    "count": 20
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 500,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.02,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Evil Presence",
+            "asset": "YakushimaPainting_Cthulhu",
+            "icon": "/icons/structures/T_icon_buildObject_YakushimaPainting_Cthulhu.webp",
+            "description": "[Tides of Terraria]\r\nA painting that can be hung on a wall.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WallDecoration",
+            "type_a_display": "Furniture",
+            "required_work_amount": 2000.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 10
+                },
+                {
+                    "id": "Fiber",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.86,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Desiccated Dunes",
+            "asset": "YakushimaPainting_DesertLandscape",
+            "icon": "/icons/structures/T_icon_buildObject_YakushimaPainting_DesertLandscape.webp",
+            "description": "[Tides of Terraria]\r\nA painting that can be hung on a wall.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WallDecoration",
+            "type_a_display": "Furniture",
+            "required_work_amount": 2000.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 10
+                },
+                {
+                    "id": "Fiber",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.86,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Duneshelter",
+            "asset": "YakushimaPainting_DesertVillage",
+            "icon": "/icons/structures/T_icon_buildObject_YakushimaPainting_DesertVillage.webp",
+            "description": "[Tides of Terraria]\r\nA painting that can be hung on a wall.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WallDecoration",
+            "type_a_display": "Furniture",
+            "required_work_amount": 2000.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 10
+                },
+                {
+                    "id": "Fiber",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.86,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Underground Reward",
+            "asset": "YakushimaPainting_Heart",
+            "icon": "/icons/structures/T_icon_buildObject_YakushimaPainting_Heart.webp",
+            "description": "[Tides of Terraria]\r\nA painting that can be hung on a wall.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WallDecoration",
+            "type_a_display": "Furniture",
+            "required_work_amount": 2000.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 10
+                },
+                {
+                    "id": "Fiber",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.86,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "First Encounter",
+            "asset": "YakushimaPainting_Slime",
+            "icon": "/icons/structures/T_icon_buildObject_YakushimaPainting_Slime.webp",
+            "description": "[Tides of Terraria]\r\nA painting that can be hung on a wall.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WallDecoration",
+            "type_a_display": "Furniture",
+            "required_work_amount": 2000.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 10
+                },
+                {
+                    "id": "Fiber",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.86,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Happy Little Tree",
+            "asset": "YakushimaPainting_Tree",
+            "icon": "/icons/structures/T_icon_buildObject_YakushimaPainting_Tree.webp",
+            "description": "[Tides of Terraria]\r\nA painting that can be hung on a wall.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::WallDecoration",
+            "type_a_display": "Furniture",
+            "required_work_amount": 2000.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 10
+                },
+                {
+                    "id": "Fiber",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 1.86,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 2000,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.08,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Sunflower",
+            "asset": "YakushimaSunflower",
+            "icon": "/icons/structures/T_icon_buildObject_YakushimaSunflower.webp",
+            "description": "[Tides of Terraria]\r\nA realistic replication of a sunflower.\r\nFor decoration only–cannot be harvested for materials.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Houseplants",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 10
+                },
+                {
+                    "id": "Fiber",
+                    "count": 10
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 500,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.02,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Faux Terraria Greenery A",
+            "asset": "YakushimaTree01",
+            "icon": "/icons/structures/T_icon_buildObject_YakushimaTree01.webp",
+            "description": "[Tides of Terraria]\r\nA realistic replication of some greenery.\r\nFor decoration only–cannot be harvested for materials.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Houseplants",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 20
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 500,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.02,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Faux Terraria Greenery B",
+            "asset": "YakushimaTree02",
+            "icon": "/icons/structures/T_icon_buildObject_YakushimaTree02.webp",
+            "description": "[Tides of Terraria]\r\nA realistic replication of some greenery.\r\nFor decoration only–cannot be harvested for materials.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Houseplants",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 20
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 500,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.02,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
+        },
+        {
+            "name": "Faux Terraria Greenery C",
+            "asset": "YakushimaTree03",
+            "icon": "/icons/structures/T_icon_buildObject_YakushimaTree03.webp",
+            "description": "[Tides of Terraria]\r\nA realistic replication of some greenery.\r\nFor decoration only–cannot be harvested for materials.",
+            "type_a": "EPalBuildObjectTypeA::Furniture",
+            "type_b": "EPalBuildObjectTypeB::Infra_Environment",
+            "type_ui_display": "EPalBuildObjectTypeForUIDisplay::Houseplants",
+            "type_a_display": "Furniture",
+            "required_work_amount": 3000.0,
+            "materials": [
+                {
+                    "id": "Wood_Fine",
+                    "count": 20
+                }
+            ],
+            "rank": 1,
+            "build_capacity": 0,
+            "asset_value": 1,
+            "build_exp_rate": 2.21,
+            "required_energy_type": "EPalEnergyType::None",
+            "consume_energy_speed": 0.0,
+            "material_type": "EPalMapObjectMaterialType::Wood",
+            "material_sub_type": "EPalMapObjectMaterialSubType::Wood",
+            "hp": 500,
+            "defense": 2,
+            "belongs_to_base": true,
+            "deterioration_damage": 0.02,
+            "install_max_per_base": 0,
+            "is_paintable": false,
+            "blueprint_item_id": "None"
         },
         {
             "name": "Yakushima_Crystal",
@@ -34143,7 +36584,7 @@
             "asset": "Accessory_ExplosionResist",
             "icon": "/icons/technologies/T_itemicon_Accessory_ExplosionResist.webp",
             "type": "standard",
-            "description": "A lightweight yet durable undergarment made from special fibers.\r\nIt nullifies damage from explosions.",
+            "description": "An undershirt made from Explosion-Resistant Fiber.\r\nIts built-in mechanism cancels out the impact of nearby explosions,\r\nnullifying explosion damage to both the wearer and the Pal fighting alongside you.",
             "level_cap": 76,
             "tier": 0,
             "cost": 5,
@@ -34228,7 +36669,7 @@
             "asset": "Accessory_TalentChecker",
             "icon": "/icons/technologies/T_itemicon_Accessory_TalentChecker.webp",
             "type": "boss",
-            "description": "Glasses used to discern hidden Pal potentials.\r\nDisplays Health, Attack and Defense stats on a scale of 0 to 100.",
+            "description": "Glasses used to discern Pals' hidden potential.\r\nDisplays Health, Attack and Defense potential on a scale of 0 to 100.",
             "level_cap": 34,
             "tier": 0,
             "cost": 4,
@@ -34343,7 +36784,7 @@
             ]
         },
         {
-            "name": "Cold-Resistant Ancient Armor",
+            "name": "Cold Resistant Ancient Armor",
             "asset": "AncientArmorCold",
             "icon": "/icons/technologies/T_itemicon_Armor_AncientArmorCold.webp",
             "type": "standard",
@@ -34360,7 +36801,7 @@
             ]
         },
         {
-            "name": "Heat-Resistant Ancient Armor",
+            "name": "Heat Resistant Ancient Armor",
             "asset": "AncientArmorHeat",
             "icon": "/icons/technologies/T_itemicon_Armor_AncientArmorHeat.webp",
             "type": "standard",
@@ -34577,7 +37018,8 @@
                 "Ancient_WallGate",
                 "Ancient_SlopedRoofCorner",
                 "Ancient_PyramidRoof",
-                "Ancient_SlopedRoofCornerReverse"
+                "Ancient_SlopedRoofCornerReverse",
+                "Ancient_DiagonalFence"
             ],
             "unlock_item_recipes": []
         },
@@ -34586,7 +37028,7 @@
             "asset": "Ancient_MedicalPalBed",
             "icon": "/icons/technologies/T_icon_buildObject_Ancient_MedicalPalBed.webp",
             "type": "standard",
-            "description": "An ultimate Pal Bed made from ancient recovery pod with soft matress.\r\nIt offers one of the highest SAN recovery rates of all Pal beds, quickly relieving fatigue.\r\nIt is the same size as a Large Pal Bed, allowing large Pals to rest comfortably.",
+            "description": "A top-quality Pal Bed made from an ancient healing pod lined with soft bedding.\r\nIt offers one of the highest recovery rates of all Pal Beds and also restores SAN.\r\nIt is the same size as a Large Pal Bed, allowing large Pals to rest comfortably.",
             "level_cap": 73,
             "tier": 0,
             "cost": 3,
@@ -34824,7 +37266,7 @@
             "asset": "BaseCampWorkHard02",
             "icon": "/icons/technologies/T_icon_buildObject_BaseCampWorkHard02.webp",
             "type": "standard",
-            "description": "A refined monitoring station with improved materials and structure.\r\nIn addition to being able to issue work orders, the system also lowers the SAN cost for Pals working at the base. \r\nWorking conditions are slightly improved, making Pals less likely to become dissatisfied.",
+            "description": "A refined monitoring stand with improved materials and structure.\r\nIn addition to being able to issue work orders, the system also lowers the SAN cost for Pals working at the base. \r\nWorking conditions are slightly improved, making Pals less likely to become dissatisfied.",
             "level_cap": 28,
             "tier": 0,
             "cost": 3,
@@ -34841,7 +37283,7 @@
             "asset": "BaseCampWorkHard03",
             "icon": "/icons/technologies/T_icon_buildObject_BaseCampWorkHard03.webp",
             "type": "standard",
-            "description": "A monitoring station based on ancient technology, embedded with Red Paldium.\r\nIt issues commands across the entire base through a holographic interface, reducing SAN depletion in Pals.\r\nA special wavelength surrounds the base, keeping Pals calm even in harsh working environments.",
+            "description": "A monitoring stand based on ancient technology, embedded with Red Paldium.\r\nIt issues commands across the entire base through a holographic interface, reducing SAN depletion in Pals.\r\nA special wavelength surrounds the base, keeping Pals calm even in harsh working environments.",
             "level_cap": 71,
             "tier": 0,
             "cost": 5,
@@ -36011,6 +38453,23 @@
             ]
         },
         {
+            "name": "Necromus Statue",
+            "asset": "BlackCentaurStatue",
+            "icon": "/icons/technologies/T_icon_buildObject_BlackCentaurStatue.webp",
+            "type": "standard",
+            "description": "Decorative Necromus statue.",
+            "level_cap": 62,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "BlackCentaurStatue"
+            ],
+            "unlock_item_recipes": []
+        },
+        {
             "name": "Gigantic Furnace",
             "asset": "BlastFurnace4",
             "icon": "/icons/technologies/T_icon_buildObject_BlastFurnace4.webp",
@@ -36083,7 +38542,7 @@
             "asset": "Cake02",
             "icon": "/icons/technologies/T_itemicon_food_Cake02.webp",
             "type": "standard",
-            "description": "Place it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg.\r\nThe talents of the resulting Pals will grow slightly more easily.",
+            "description": "Place it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg.\r\nThe potential of the resulting Pals will grow slightly more easily.",
             "level_cap": 30,
             "tier": 0,
             "cost": 4,
@@ -36117,7 +38576,7 @@
             "asset": "Cake04",
             "icon": "/icons/technologies/T_itemicon_food_Cake04.webp",
             "type": "standard",
-            "description": "Place it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg.\r\nMutations are more likely to occur, and talents will grow more easily.",
+            "description": "Place it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg.\r\nMutations are more likely to occur, and potential will grow more easily.",
             "level_cap": 60,
             "tier": 0,
             "cost": 4,
@@ -36269,7 +38728,7 @@
         {
             "name": "Cloth2",
             "asset": "Cloth2",
-            "icon": "/icons/technologies/T_itemicon_Material_Cloth.webp",
+            "icon": "/icons/technologies/T_itemicon_Material_Cloth2.webp",
             "type": "standard",
             "description": "Woven from large amounts of Wool.\r\nRequired to create high quality armor.\r\nCan be made at High-Quality Workbench.",
             "level_cap": 36,
@@ -36288,7 +38747,7 @@
             "asset": "CompositeDesk",
             "icon": "/icons/technologies/T_icon_buildObject_CompositeDesk.webp",
             "type": "standard",
-            "description": "A facility that lets you combine multiple schematics to create more advanced ones.",
+            "description": "Allows the building of a facility that lets you combine\r\nmultiple schematics to create more advanced ones.\r\nAlso permits the production of decorative schematics.",
             "level_cap": 45,
             "tier": 0,
             "cost": 4,
@@ -36296,7 +38755,8 @@
             "require_tower_boss": "None",
             "is_boss_tech": false,
             "unlock_build_objects": [
-                "CompositeDesk"
+                "CompositeDesk",
+                "BlueprintDecoration"
             ],
             "unlock_item_recipes": []
         },
@@ -36403,7 +38863,7 @@
             "unlock_item_recipes": []
         },
         {
-            "name": "Hexolite Quartz Mine",
+            "name": "Hexolite Quartz Quarry",
             "asset": "CrystalPit",
             "icon": "/icons/technologies/T_icon_buildObject_CrystalPit.webp",
             "type": "boss",
@@ -36613,6 +39073,23 @@
             ]
         },
         {
+            "name": "Great Eagle Statue Replica",
+            "asset": "EagleStatueReplica",
+            "icon": "/icons/technologies/T_icon_buildObject_EagleStatueReplica.webp",
+            "type": "standard",
+            "description": "A faithful replication of a Great Eagle Statue.\r\nFor decoration only–does not enable fast travel.",
+            "level_cap": 50,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "EagleStatueReplica"
+            ],
+            "unlock_item_recipes": []
+        },
+        {
             "name": "Stun Baton",
             "asset": "ElecBaton",
             "icon": "/icons/technologies/T_itemicon_Weapon_ElecBaton.webp",
@@ -36813,6 +39290,23 @@
             "is_boss_tech": false,
             "unlock_build_objects": [
                 "Expedition"
+            ],
+            "unlock_item_recipes": []
+        },
+        {
+            "name": "Pal Expedition Station (Transmission Type)",
+            "asset": "ExpeditionAncient",
+            "icon": "/icons/technologies/T_icon_buildObject_ExpeditionAncient.webp",
+            "type": "standard",
+            "description": "A facility that allows Pals to be sent on expeditions to places like dungeons.\r\nThe successful implementation of an ancient warp device has resulted in a smaller facility and increased rewards.",
+            "level_cap": 43,
+            "tier": 0,
+            "cost": 3,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "ExpeditionAncient"
             ],
             "unlock_item_recipes": []
         },
@@ -37749,7 +40243,14 @@
                 "CableCoil01_Iron",
                 "GarbageBag_Iron",
                 "PipeClay01_Iron",
-                "Tire01_Iron"
+                "Tire01_Iron",
+                "GasTankDecoration",
+                "GangTent",
+                "WoodenBoat01",
+                "WellDecoration",
+                "OpenTent",
+                "CartDecoration",
+                "CannonDecoration"
             ],
             "unlock_item_recipes": []
         },
@@ -37912,7 +40413,81 @@
                 "Koro",
                 "Seika",
                 "Tansu",
-                "Fudukue"
+                "Fudukue",
+                "JapaneseUmbrella",
+                "ToriiDecoration"
+            ],
+            "unlock_item_recipes": []
+        },
+        {
+            "name": "Egg Model Set",
+            "asset": "FurnitureSet_PalEgg",
+            "icon": "/icons/technologies/T_icon_buildObject_Furniture_PalEgg_Water.webp",
+            "type": "standard",
+            "description": "A set of Pal Egg models.",
+            "level_cap": 18,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "Furniture_PalEgg_Water",
+                "Furniture_PalEgg_Leaf",
+                "Furniture_PalEgg_Ice",
+                "Furniture_PalEgg_Fire",
+                "Furniture_PalEgg_Electricity",
+                "Furniture_PalEgg_Earth",
+                "Furniture_PalEgg_Dragon",
+                "Furniture_PalEgg_Dark",
+                "Furniture_PalEgg"
+            ],
+            "unlock_item_recipes": []
+        },
+        {
+            "name": "Terraria Decoration Set",
+            "asset": "FurnitureSet_Terraria",
+            "icon": "/icons/technologies/T_icon_buildObject_YakushimaTree01.webp",
+            "type": "standard",
+            "description": "[Tides of Terraria]\r\nA set of decorative furniture.\r\nIncludes paintings, statues, and replicas of plants.",
+            "level_cap": 49,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "YakushimaTree01",
+                "YakushimaTree02",
+                "YakushimaTree03",
+                "YakushimaMushroom",
+                "YakushimaPainting_Heart",
+                "YakushimaPainting_Cthulhu",
+                "YakushimaPainting_DesertLandscape",
+                "YakushimaPainting_DesertVillage",
+                "YakushimaPainting_Tree",
+                "YakushimaPainting_Slime",
+                "YakushimaKnightStatue",
+                "YakushimaSunflower"
+            ],
+            "unlock_item_recipes": []
+        },
+        {
+            "name": "Gilded City Lighting Set",
+            "asset": "FurnitureSet_WorldTreeLighting",
+            "icon": "/icons/technologies/T_icon_buildObject_WorldTreeCurvedLamp.webp",
+            "type": "standard",
+            "description": "A set of light fixtures from the Gilded City.\r\nRequires electricity to light.",
+            "level_cap": 74,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "WorldTreeCurvedLamp",
+                "WorldTreeHangingLamp",
+                "WorldTreeLamppost"
             ],
             "unlock_item_recipes": []
         },
@@ -38140,7 +40715,8 @@
                 "Glass_WallGate",
                 "Glass_SlopedRoofCorner",
                 "Glass_PyramidRoof",
-                "Glass_SlopedRoofCornerReverse"
+                "Glass_SlopedRoofCornerReverse",
+                "Glass_DiagonalFence"
             ],
             "unlock_item_recipes": []
         },
@@ -38158,6 +40734,23 @@
             "is_boss_tech": false,
             "unlock_build_objects": [
                 "GlobalPalStorage"
+            ],
+            "unlock_item_recipes": []
+        },
+        {
+            "name": "Fake Gold Bars",
+            "asset": "GoldBars",
+            "icon": "/icons/technologies/T_icon_buildObject_GoldBars.webp",
+            "type": "standard",
+            "description": "Decorative gold bars.\r\nThese replicas have no monetary value.",
+            "level_cap": 19,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "GoldBars"
             ],
             "unlock_item_recipes": []
         },
@@ -38440,7 +41033,7 @@
             "icon": "/icons/technologies/T_icon_buildObject_IceHorseStatue.webp",
             "type": "standard",
             "description": "Decorative Frostallion statue.",
-            "level_cap": 64,
+            "level_cap": 63,
             "tier": 0,
             "cost": 1,
             "require_technology": "",
@@ -38448,6 +41041,23 @@
             "is_boss_tech": false,
             "unlock_build_objects": [
                 "IceHorseStatue"
+            ],
+            "unlock_item_recipes": []
+        },
+        {
+            "name": "Frostallion Noct Statue",
+            "asset": "IceHorse_DarkStatue",
+            "icon": "/icons/technologies/T_icon_buildObject_IceHorse_DarkStatue.webp",
+            "type": "standard",
+            "description": "Decorative Frostallion Noct statue.",
+            "level_cap": 63,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "IceHorse_DarkStatue"
             ],
             "unlock_item_recipes": []
         },
@@ -38690,7 +41300,8 @@
                 "JapaneseStyle_WallGate",
                 "JapaneseStyle_SlopedRoofCorner",
                 "JapaneseStyle_PyramidRoof",
-                "JapaneseStyle_SlopedRoofCornerReverse"
+                "JapaneseStyle_SlopedRoofCornerReverse",
+                "JapaneseStyle_DiagonalFence"
             ],
             "unlock_item_recipes": []
         },
@@ -38727,6 +41338,23 @@
             "unlock_item_recipes": [
                 "Katana"
             ]
+        },
+        {
+            "name": "Panthalus Statue",
+            "asset": "KingWhaleStatue",
+            "icon": "/icons/technologies/T_icon_buildObject_KingWhaleStatue.webp",
+            "type": "standard",
+            "description": "Decorative Panthalus statue.",
+            "level_cap": 80,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "KingWhaleStatue"
+            ],
+            "unlock_item_recipes": []
         },
         {
             "name": "Pal Labor Research Lab",
@@ -38916,11 +41544,11 @@
             ]
         },
         {
-            "name": "Meteor Launcher",
+            "name": "Meteor Launcher Set",
             "asset": "Launcher_Meteor",
             "icon": "/icons/technologies/T_itemicon_Weapon_Launcher_Meteor.webp",
             "type": "standard",
-            "description": "A phenomenal weapon that fires a meteor. \r\nUpon striking its target, it creates an explosion similar to a meteorite impact.\r\nCan be crafted at Weapon Assembly Line.",
+            "description": "A set containing Meteor Launcher and Meteorite Ammo.\r\nExplodes like a meteorite on impact.\r\nCan be crafted at Weapon Assembly Line.",
             "level_cap": 38,
             "tier": 0,
             "cost": 3,
@@ -39017,6 +41645,23 @@
             "unlock_item_recipes": [
                 "ManganeseIngot"
             ]
+        },
+        {
+            "name": "Coralum Quarry",
+            "asset": "ManganesePit_2",
+            "icon": "/icons/technologies/T_icon_buildObject_ManganesePit_2.webp",
+            "type": "boss",
+            "description": "Facility for producing Coralum Ore.\r\nDigging Coralum Ore is grueling physical work.\r\nLeave it to a Pal that is good at mining.",
+            "level_cap": 64,
+            "tier": 0,
+            "cost": 5,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": true,
+            "unlock_build_objects": [
+                "ManganesePit_2"
+            ],
+            "unlock_item_recipes": []
         },
         {
             "name": "Human-Powered Generator",
@@ -39168,7 +41813,8 @@
                 "Iron_WallGate",
                 "Iron_SlopedRoofCorner",
                 "Iron_PyramidRoof",
-                "Iron_SlopedRoofCornerReverse"
+                "Iron_SlopedRoofCornerReverse",
+                "Iron_DiagonalFence"
             ],
             "unlock_item_recipes": []
         },
@@ -39605,14 +42251,16 @@
             "asset": "PalSphere_Ancient_1",
             "icon": "/icons/technologies/T_itemicon_PalSphere_Ancient_1.webp",
             "type": "standard",
-            "description": "An item that captures Pals when thrown.\r\nA high-grade Sphere from an ancient civilization that secured coexistence with Pals.",
+            "description": "An item that captures Pals when thrown.\r\nA high-grade Sphere from an ancient civilization that secured coexistence with Pals.\r\nCan be crafted at Ancient Workbench.\r\nAlso unlocks a decorative model of this Sphere.",
             "level_cap": 67,
             "tier": 0,
             "cost": 5,
             "require_technology": "",
             "require_tower_boss": "None",
             "is_boss_tech": false,
-            "unlock_build_objects": [],
+            "unlock_build_objects": [
+                "Furniture_PalSphere_Ancient1"
+            ],
             "unlock_item_recipes": [
                 "PalSphere_Ancient_1"
             ]
@@ -39622,14 +42270,16 @@
             "asset": "PalSphere_Ancient_2",
             "icon": "/icons/technologies/T_itemicon_PalSphere_Ancient_2.webp",
             "type": "standard",
-            "description": "A tool that captures Pals when thrown.\r\nAn ultimate Sphere created as the pinnacle of an ancient civilization, imbued with the power of the World Tree.",
+            "description": "A tool that captures Pals when thrown.\r\nAn ultimate Sphere created as the pinnacle of an ancient civilization, imbued with the power of the World Tree.\r\nCan be crafted at Ancient Workbench.\r\nAlso unlocks a decorative model of this Sphere.",
             "level_cap": 74,
             "tier": 0,
             "cost": 5,
             "require_technology": "",
             "require_tower_boss": "None",
             "is_boss_tech": false,
-            "unlock_build_objects": [],
+            "unlock_build_objects": [
+                "Furniture_PalSphere_Ancient2"
+            ],
             "unlock_item_recipes": [
                 "PalSphere_Ancient_2"
             ]
@@ -39639,14 +42289,16 @@
             "asset": "PalSphere_Exotic",
             "icon": "/icons/technologies/T_itemicon_PalSphere_Exotic.webp",
             "type": "standard",
-            "description": "An item that captures Pals when thrown.\r\nBoasting incredible performance, it can capture Pals that fall outside regular standards.",
+            "description": "An item that captures Pals when thrown.\r\nBoasting incredible performance, it can capture Pals that fall outside regular standards.\r\nCan be crafted at Advanced Sphere Assembly Line.\r\nAlso unlocks a decorative model of this Sphere.",
             "level_cap": 58,
             "tier": 0,
             "cost": 5,
             "require_technology": "",
             "require_tower_boss": "None",
             "is_boss_tech": false,
-            "unlock_build_objects": [],
+            "unlock_build_objects": [
+                "Furniture_PalSphere_Exotic"
+            ],
             "unlock_item_recipes": [
                 "PalSphere_Exotic"
             ]
@@ -39702,6 +42354,23 @@
             "unlock_item_recipes": [
                 "Polymer"
             ]
+        },
+        {
+            "name": "Neptilius Statue",
+            "asset": "PoseidonOrcaStatue",
+            "icon": "/icons/technologies/T_icon_buildObject_PoseidonOrcaStatue.webp",
+            "type": "standard",
+            "description": "Decorative Neptilius statue.",
+            "level_cap": 64,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "PoseidonOrcaStatue"
+            ],
+            "unlock_item_recipes": []
         },
         {
             "name": "Advanced Recovery Meds",
@@ -40585,7 +43254,25 @@
                 "SF_WallGate",
                 "SF_SlopedRoofCorner",
                 "SF_PyramidRoof",
-                "SF_SlopedRoofCornerReverse"
+                "SF_SlopedRoofCornerReverse",
+                "SF_DiagonalFence"
+            ],
+            "unlock_item_recipes": []
+        },
+        {
+            "name": "Paladius Statue",
+            "asset": "SaintCentaurStatue",
+            "icon": "/icons/technologies/T_icon_buildObject_SaintCentaurStatue.webp",
+            "type": "standard",
+            "description": "Decorative Paladius statue.",
+            "level_cap": 62,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "SaintCentaurStatue"
             ],
             "unlock_item_recipes": []
         },
@@ -43367,7 +46054,7 @@
             "asset": "Special_PalRankUp",
             "icon": "/icons/technologies/T_icon_buildObject_CharacterRankUp.webp",
             "type": "boss",
-            "description": "Combines several Pals of the same type\r\nto create a higher-ranked version.",
+            "description": "Condenses and combines several Pals of the same type to create a higher-ranked version.",
             "level_cap": 14,
             "tier": 0,
             "cost": 2,
@@ -43384,14 +46071,16 @@
             "asset": "Special_PalSphere_Grade_01",
             "icon": "/icons/technologies/T_itemicon_PalSphere.webp",
             "type": "standard",
-            "description": "An item that captures Pals when thrown.\r\nThis basic model is only effective on low level Pals.",
+            "description": "An item that captures Pals when thrown.\r\nThis basic model is only effective on low level Pals.\r\nAlso unlocks a decorative model of this Sphere.",
             "level_cap": 2,
             "tier": 0,
             "cost": 1,
             "require_technology": "",
             "require_tower_boss": "None",
             "is_boss_tech": false,
-            "unlock_build_objects": [],
+            "unlock_build_objects": [
+                "Furniture_PalSphere"
+            ],
             "unlock_item_recipes": [
                 "PalSphere"
             ]
@@ -43401,14 +46090,16 @@
             "asset": "Special_PalSphere_Grade_02",
             "icon": "/icons/technologies/T_itemicon_PalSphere_Mega.webp",
             "type": "standard",
-            "description": "An item that captures Pals when thrown. \r\nIts capabilities have been improved, allowing it to catch a wider range of Pals.\r\nCan be crafted at Sphere Workbench.",
+            "description": "An item that captures Pals when thrown. \r\nIts capabilities have been improved, allowing it to catch a wider range of Pals.\r\nCan be crafted at Sphere Workbench.\r\nAlso unlocks a decorative model of this Sphere.",
             "level_cap": 14,
             "tier": 0,
             "cost": 2,
             "require_technology": "",
             "require_tower_boss": "None",
             "is_boss_tech": false,
-            "unlock_build_objects": [],
+            "unlock_build_objects": [
+                "Furniture_PalSphere_Mega"
+            ],
             "unlock_item_recipes": [
                 "PalSphere_Mega"
             ]
@@ -43418,14 +46109,16 @@
             "asset": "Special_PalSphere_Grade_03",
             "icon": "/icons/technologies/T_itemicon_PalSphere_Giga.webp",
             "type": "standard",
-            "description": "An item that captures Pals when thrown. \r\nAble to capture moderately powerful Pals.\r\nCan be crafted at Sphere Workbench.",
+            "description": "An item that captures Pals when thrown. \r\nAble to capture moderately powerful Pals.\r\nCan be crafted at Sphere Workbench.\r\nAlso unlocks a decorative model of this Sphere.",
             "level_cap": 20,
             "tier": 0,
             "cost": 3,
             "require_technology": "",
             "require_tower_boss": "None",
             "is_boss_tech": false,
-            "unlock_build_objects": [],
+            "unlock_build_objects": [
+                "Furniture_PalSphere_Giga"
+            ],
             "unlock_item_recipes": [
                 "PalSphere_Giga"
             ]
@@ -43435,14 +46128,16 @@
             "asset": "Special_PalSphere_Grade_04",
             "icon": "/icons/technologies/T_itemicon_PalSphere_Tera.webp",
             "type": "standard",
-            "description": "An item that captures Pals when thrown. \r\nEnhanced capabilities allow it to capture even more powerful Pals.\r\nCan be crafted at Sphere Assembly Line.",
+            "description": "An item that captures Pals when thrown. \r\nEnhanced capabilities allow it to capture even more powerful Pals.\r\nCan be crafted at Sphere Assembly Line.\r\nAlso unlocks a decorative model of this Sphere.",
             "level_cap": 27,
             "tier": 0,
             "cost": 3,
             "require_technology": "",
             "require_tower_boss": "None",
             "is_boss_tech": false,
-            "unlock_build_objects": [],
+            "unlock_build_objects": [
+                "Furniture_PalSphere_Tera"
+            ],
             "unlock_item_recipes": [
                 "PalSphere_Tera"
             ]
@@ -43452,14 +46147,16 @@
             "asset": "Special_PalSphere_Grade_05",
             "icon": "/icons/technologies/T_itemicon_PalSphere_Master.webp",
             "type": "standard",
-            "description": "An item that captures Pals when thrown. \r\nNot many Pals can escape its highly efficient design.\r\nCan be crafted at Sphere Assembly Line II.",
+            "description": "An item that captures Pals when thrown. \r\nNot many Pals can escape its highly efficient design.\r\nCan be crafted at Sphere Assembly Line II.\r\nAlso unlocks a decorative model of this Sphere.",
             "level_cap": 35,
             "tier": 0,
             "cost": 4,
             "require_technology": "",
             "require_tower_boss": "None",
             "is_boss_tech": false,
-            "unlock_build_objects": [],
+            "unlock_build_objects": [
+                "Furniture_PalSphere_Master"
+            ],
             "unlock_item_recipes": [
                 "PalSphere_Master"
             ]
@@ -43469,14 +46166,16 @@
             "asset": "Special_PalSphere_Grade_06",
             "icon": "/icons/technologies/T_itemicon_PalSphere_Legend.webp",
             "type": "standard",
-            "description": "An item that captures Pals when thrown. \r\nVery few Pals can escape its perfected design.\r\nCan be crafted at Sphere Assembly Line II.",
+            "description": "An item that captures Pals when thrown. \r\nVery few Pals can escape its perfected design.\r\nCan be crafted at Sphere Assembly Line II.\r\nAlso unlocks a decorative model of this Sphere.",
             "level_cap": 44,
             "tier": 0,
             "cost": 5,
             "require_technology": "",
             "require_tower_boss": "None",
             "is_boss_tech": false,
-            "unlock_build_objects": [],
+            "unlock_build_objects": [
+                "Furniture_PalSphere_Legend"
+            ],
             "unlock_item_recipes": [
                 "PalSphere_Legend"
             ]
@@ -43486,14 +46185,16 @@
             "asset": "Special_PalSphere_Grade_07",
             "icon": "/icons/technologies/T_itemicon_PalSphere_Ultimate.webp",
             "type": "standard",
-            "description": "An item that captures Pals when thrown. \r\nAlmost no Pals can escape its flawless design.\r\nCan be crafted at Sphere Assembly Line II.",
+            "description": "An item that captures Pals when thrown. \r\nAlmost no Pals can escape its flawless design.\r\nCan be crafted at Sphere Assembly Line II.\r\nAlso unlocks a decorative model of this Sphere.",
             "level_cap": 51,
             "tier": 0,
             "cost": 5,
             "require_technology": "",
             "require_tower_boss": "None",
             "is_boss_tech": false,
-            "unlock_build_objects": [],
+            "unlock_build_objects": [
+                "Furniture_PalSphere_Ultimate"
+            ],
             "unlock_item_recipes": [
                 "PalSphere_Ultimate"
             ]
@@ -43733,7 +46434,8 @@
                 "Stone_WallGate",
                 "Stone_SlopedRoofCorner",
                 "Stone_PyramidRoof",
-                "Stone_SlopedRoofCornerReverse"
+                "Stone_SlopedRoofCornerReverse",
+                "Stone_DiagonalFence"
             ],
             "unlock_item_recipes": []
         },
@@ -44113,6 +46815,24 @@
             ]
         },
         {
+            "name": "Weapon Mount Set",
+            "asset": "WeaponDisplay",
+            "icon": "/icons/technologies/T_icon_buildObject_WeaponDisplay_Floor.webp",
+            "type": "standard",
+            "description": "Mounts used to display weapons.\r\nIncludes flat stands to be placed on\r\nfloors or tables, and wall-mounted options.",
+            "level_cap": 16,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "WeaponDisplay_Floor",
+                "WeaponDisplay_Wall"
+            ],
+            "unlock_item_recipes": []
+        },
+        {
             "name": "Advanced Weapon Assembly Line",
             "asset": "WeaponFactory_Dirty_04",
             "icon": "/icons/technologies/T_icon_buildObject_WeaponFactory_Dirty_04.webp",
@@ -44126,6 +46846,23 @@
             "is_boss_tech": false,
             "unlock_build_objects": [
                 "WeaponFactory_Dirty_04"
+            ],
+            "unlock_item_recipes": []
+        },
+        {
+            "name": "Echoing Shrine Replica",
+            "asset": "WhaleShrineReplica",
+            "icon": "/icons/technologies/T_icon_buildObject_WhaleShrineReplica.webp",
+            "type": "standard",
+            "description": "A decorative replica of an Echoing Shrine.\r\nNothing will happen if you touch it.",
+            "level_cap": 72,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "WhaleShrineReplica"
             ],
             "unlock_item_recipes": []
         },
@@ -44245,7 +46982,8 @@
                 "Wooden_WallGate",
                 "Wooden_SlopedRoofCorner",
                 "Wooden_PyramidRoof",
-                "Wooden_SlopedRoofCornerReverse"
+                "Wooden_SlopedRoofCornerReverse",
+                "Wood_DiagonalFence"
             ],
             "unlock_item_recipes": []
         },
@@ -44297,6 +47035,23 @@
             "is_boss_tech": false,
             "unlock_build_objects": [
                 "Workbench"
+            ],
+            "unlock_item_recipes": []
+        },
+        {
+            "name": "Astralym Statue",
+            "asset": "WorldTreeDragonStatue",
+            "icon": "/icons/technologies/T_icon_buildObject_WorldTreeDragonStatue.webp",
+            "type": "standard",
+            "description": "Decorative Astralym statue.",
+            "level_cap": 80,
+            "tier": 0,
+            "cost": 1,
+            "require_technology": "",
+            "require_tower_boss": "None",
+            "is_boss_tech": false,
+            "unlock_build_objects": [
+                "WorldTreeDragonStatue"
             ],
             "unlock_item_recipes": []
         },
@@ -44739,7 +47494,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Handcraft3_4": {
             "TextId": "NAME_HANDCRAFT15",
@@ -45279,7 +48034,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "EmitFlame3_4": {
             "TextId": "NAME_EMITFIRE13",
@@ -45360,7 +48115,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::Ingot",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": true
+            "bIsEssential": false
         },
         "EmitFlame4_3": {
             "TextId": "NAME_EMITFIRE16",
@@ -45446,7 +48201,7 @@
         "EmitFlame3_5": {
             "TextId": "NAME_EMITFIRE20",
             "LabCategoryWorkSuitability": "EPalWorkSuitability::EmitFlame",
-            "LabCategorySubType": "EPalLabCategorySubType::AttackRateBaseCampWorker",
+            "LabCategorySubType": "EPalLabCategorySubType::DefenseRateBaseCampWorker",
             "AssignDefineId": "Lab_Fire_7",
             "RequiredWorkAmount": 10000000,
             "ResearchSpaceBlueprintClassName": "BP_LabResearchSpace_EmitFlame",
@@ -45711,7 +48466,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Watering2_4": {
             "TextId": "NAME_WATERING9",
@@ -45819,7 +48574,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Watering3_4": {
             "TextId": "NAME_WATERING13",
@@ -46251,7 +49006,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Seeding2_5": {
             "TextId": "NAME_SEEDING10",
@@ -46278,7 +49033,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Seeding2_6": {
             "TextId": "NAME_SEEDING11",
@@ -46386,7 +49141,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Seeding3_4": {
             "TextId": "NAME_SEEDING15",
@@ -46445,7 +49200,7 @@
         "Seeding3_5": {
             "TextId": "NAME_SEEDING19",
             "LabCategoryWorkSuitability": "EPalWorkSuitability::Seeding",
-            "LabCategorySubType": "EPalLabCategorySubType::AttackRateBaseCampWorker",
+            "LabCategorySubType": "EPalLabCategorySubType::DefenseRateBaseCampWorker",
             "AssignDefineId": "Lab_Seeding_7",
             "RequiredWorkAmount": 3000000,
             "ResearchSpaceBlueprintClassName": "BP_LabResearchSpace_Seeding",
@@ -46791,7 +49546,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "GenerateEnergy3_4": {
             "TextId": "NAME_GEN_ENERGY12",
@@ -47358,7 +50113,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Deforest3_4": {
             "TextId": "NAME_DEFOREST15",
@@ -47417,7 +50172,7 @@
         "Deforest3_5": {
             "TextId": "NAME_DEFOREST18",
             "LabCategoryWorkSuitability": "EPalWorkSuitability::Deforest",
-            "LabCategorySubType": "EPalLabCategorySubType::AttackRateBaseCampWorker",
+            "LabCategorySubType": "EPalLabCategorySubType::DefenseRateBaseCampWorker",
             "AssignDefineId": "Lab_Deforest_7",
             "RequiredWorkAmount": 3000000,
             "ResearchSpaceBlueprintClassName": "BP_LabResearchSpace_Deforest",
@@ -47790,7 +50545,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Mining3_4": {
             "TextId": "NAME_MINING13",
@@ -47817,7 +50572,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Mining4": {
             "TextId": "NAME_MINING14",
@@ -47952,7 +50707,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Cool1": {
             "TextId": "NAME_COOL1",
@@ -48033,7 +50788,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "DESC_COOL17",
-            "bIsEssential": true
+            "bIsEssential": false
         },
         "Cool1_3": {
             "TextId": "NAME_COOL3",
@@ -48303,7 +51058,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Cool3_4": {
             "TextId": "NAME_COOL13",
@@ -48443,7 +51198,7 @@
         "Cool3_5": {
             "TextId": "NAME_COOL19",
             "LabCategoryWorkSuitability": "EPalWorkSuitability::Cool",
-            "LabCategorySubType": "EPalLabCategorySubType::AttackRateBaseCampWorker",
+            "LabCategorySubType": "EPalLabCategorySubType::DefenseRateBaseCampWorker",
             "AssignDefineId": "Lab_Cool_7",
             "RequiredWorkAmount": 300000,
             "ResearchSpaceBlueprintClassName": "BP_LabResearchSpace_Cool",
@@ -48632,7 +51387,7 @@
         "Medicine2": {
             "TextId": "NAME_MEDICINE6",
             "LabCategoryWorkSuitability": "EPalWorkSuitability::ProductMedicine",
-            "LabCategorySubType": "EPalLabCategorySubType::CraftSpeed_ProductMedicine",
+            "LabCategorySubType": "EPalLabCategorySubType::LabResearchSpeed",
             "AssignDefineId": "Lab_Medicine_1",
             "RequiredWorkAmount": 200000,
             "ResearchSpaceBlueprintClassName": "BP_LabResearchSpace_Medicine",
@@ -48659,7 +51414,7 @@
         "Medicine2_2": {
             "TextId": "NAME_MEDICINE7",
             "LabCategoryWorkSuitability": "EPalWorkSuitability::ProductMedicine",
-            "LabCategorySubType": "EPalLabCategorySubType::CraftSpeed_ProductMedicine",
+            "LabCategorySubType": "EPalLabCategorySubType::LabResearchSpeed",
             "AssignDefineId": "Lab_Medicine_2",
             "RequiredWorkAmount": 500000,
             "ResearchSpaceBlueprintClassName": "BP_LabResearchSpace_Medicine",
@@ -48708,7 +51463,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Medicine2_4": {
             "TextId": "NAME_MEDICINE9",
@@ -48735,7 +51490,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         },
         "Medicine3": {
             "TextId": "NAME_MEDICINE10",
@@ -48870,7 +51625,7 @@
             "EffectOptionWorkSuitability": "EPalWorkSuitability::None",
             "EffectOptionItemType": "EPalPassiveSkillEffectTargetItemType::None",
             "EffectDescriptionTextIdOverwrite": "None",
-            "bIsEssential": false
+            "bIsEssential": true
         }
     }
 }

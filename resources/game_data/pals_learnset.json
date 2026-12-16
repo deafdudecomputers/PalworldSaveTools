@@ -1124,6 +1124,126 @@
                 "source": "egg"
             }
         ],
+        "ChickenPal_Gold": [
+            {
+                "WazaID": "EPalWazaID::Unique_ChickenPal_ChickenPeck",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::AirCanon",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::PowerShot",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::SelfDestruct",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::GrassTornado",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::SandTornado",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::FlareTornado",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::HolyBlast",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "BOSS_ChickenPal_Gold": [
+            {
+                "WazaID": "EPalWazaID::Unique_ChickenPal_ChickenPeck",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::AirCanon",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::PowerShot",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::SelfDestruct",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::GrassTornado",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::SandTornado",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::FlareTornado",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::HolyBlast",
+                "source": "levelup",
+                "level": 70
+            },
+            {
+                "WazaID": "EPalWazaID::BlizzardLance",
+                "source": "egg"
+            },
+            {
+                "WazaID": "EPalWazaID::WaterBall",
+                "source": "egg"
+            },
+            {
+                "WazaID": "EPalWazaID::DragonBreath",
+                "source": "egg"
+            },
+            {
+                "WazaID": "EPalWazaID::Flamethrower",
+                "source": "egg"
+            },
+            {
+                "WazaID": "EPalWazaID::PowerBall",
+                "source": "egg"
+            },
+            {
+                "WazaID": "EPalWazaID::SandTornado",
+                "source": "egg"
+            },
+            {
+                "WazaID": "EPalWazaID::LockonLaser",
+                "source": "egg"
+            },
+            {
+                "WazaID": "EPalWazaID::SpecialCutter",
+                "source": "egg"
+            },
+            {
+                "WazaID": "EPalWazaID::GhostFlame",
+                "source": "egg"
+            }
+        ],
         "ColorfulBird": [
             {
                 "WazaID": "EPalWazaID::SelfDestruct",
@@ -43180,6 +43300,48 @@
                 "level": 60
             }
         ],
+        "BOSS_KingWhale_2": [
+            {
+                "WazaID": "EPalWazaID::Unique_KingWhale_HomingBubble",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::CreepingBubble",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_KingWhale_AquaBlade",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_KingWhale_WaveTackle",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_KingWhale_Maelstrom",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_KingWhale_Breaching",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::HolyBlast",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_KingWhale_AquaTornado",
+                "source": "levelup",
+                "level": 60
+            }
+        ],
         "BOSS_KingWhale_otomo": [
             {
                 "WazaID": "EPalWazaID::Unique_KingWhale_HomingBubble",
@@ -56664,6 +56826,48 @@
                 "level": 9
             }
         ],
+        "BOSS_WorldTreeDragon_otomo": [
+            {
+                "WazaID": "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::DragonMeteor",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::RockBeat",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::HolyBlast",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::CommetRain",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::Psychokinesis",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
         "POLICE_ThunderDog": [
             {
                 "WazaID": "EPalWazaID::Unique_ThunderDog_BiteV2",
@@ -57824,6 +58028,842 @@
             },
             {
                 "WazaID": "EPalWazaID::DragonMeteor",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "ForestBoss": [
+            {
+                "WazaID": "EPalWazaID::Unique_ForestBoss_Otomo_MeleeCombo",
+                "source": "levelup",
+                "level": 1
+            }
+        ],
+        "DesertBoss": [
+            {
+                "WazaID": "EPalWazaID::Weapon_Use",
+                "source": "levelup",
+                "level": 1
+            }
+        ],
+        "ElectricBoss": [
+            {
+                "WazaID": "EPalWazaID::Weapon_Use",
+                "source": "levelup",
+                "level": 1
+            }
+        ],
+        "SnowBoss": [
+            {
+                "WazaID": "EPalWazaID::Weapon_Use",
+                "source": "levelup",
+                "level": 1
+            }
+        ],
+        "SakurajimaBoss": [
+            {
+                "WazaID": "EPalWazaID::Unique_SakurajimaBoss_Otomo_MeleeCombo",
+                "source": "levelup",
+                "level": 1
+            }
+        ],
+        "VikingBoss": [
+            {
+                "WazaID": "EPalWazaID::Unique_VikingBoss_Otomo_MeleeCombo",
+                "source": "levelup",
+                "level": 1
+            }
+        ],
+        "SorajimaBoss": [
+            {
+                "WazaID": "EPalWazaID::Unique_SorajimaBoss_Otomo_MeleeCombo",
+                "source": "levelup",
+                "level": 1
+            }
+        ],
+        "GYM_WorldTreeDragon_3": [
+            {
+                "WazaID": "EPalWazaID::Unique_WorldTreeDragon_PaldiumShot",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_WorldTreeDragon_PaldiumCannon",
+                "source": "levelup",
+                "level": 2
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_WorldTreeDragon_PaldiumRain",
+                "source": "levelup",
+                "level": 3
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_WorldTreeDragon_PaldiumExplosion",
+                "source": "levelup",
+                "level": 4
+            },
+            {
+                "WazaID": "EPalWazaID::RockBeat",
+                "source": "levelup",
+                "level": 5
+            },
+            {
+                "WazaID": "EPalWazaID::HolyBlast",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::Psychokinesis",
+                "source": "levelup",
+                "level": 8
+            },
+            {
+                "WazaID": "EPalWazaID::CommetRain",
+                "source": "levelup",
+                "level": 9
+            }
+        ],
+        "PREDATOR_KingBahamut_Quest_ElectricBoss": [
+            {
+                "WazaID": "EPalWazaID::PowerShot",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::FireBlast",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::StoneShotgun",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::Flamethrower",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::Inferno",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_KingBahamut_ArmSmash",
+                "source": "levelup",
+                "level": 35
+            },
+            {
+                "WazaID": "EPalWazaID::FireBall",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::RockLance",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::RockBeat",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "PREDATOR_Horus_Water_Quest_VikingBoss_Capture01": [
+            {
+                "WazaID": "EPalWazaID::AquaJet",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::BubbleShot",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorWave",
+                "source": "levelup",
+                "level": 10
+            },
+            {
+                "WazaID": "EPalWazaID::AcidRain",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorLockon",
+                "source": "levelup",
+                "level": 20
+            },
+            {
+                "WazaID": "EPalWazaID::LineGeyser",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::WallSplash",
+                "source": "levelup",
+                "level": 29
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorBeam",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_Horus_Water_AquaStorm",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::SeaGush",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "PREDATOR_MysteryMask_Quest_VikingBoss_Capture02": [
+            {
+                "WazaID": "EPalWazaID::DarkBall",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::DarkPulse",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorWave",
+                "source": "levelup",
+                "level": 10
+            },
+            {
+                "WazaID": "EPalWazaID::DarkCanon",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorLockon",
+                "source": "levelup",
+                "level": 20
+            },
+            {
+                "WazaID": "EPalWazaID::ShadowBall",
+                "source": "levelup",
+                "level": 29
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorBeam",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_MysteryMask_LifeSteal",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::DarkLegion",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "PREDATOR_WhiteTiger_Ground_Quest_VikingBoss_Capture03": [
+            {
+                "WazaID": "EPalWazaID::PowerShot",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::StoneShotgun",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorWave",
+                "source": "levelup",
+                "level": 10
+            },
+            {
+                "WazaID": "EPalWazaID::ThrowRock",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorLockon",
+                "source": "levelup",
+                "level": 20
+            },
+            {
+                "WazaID": "EPalWazaID::SandTornado",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_WhiteTiger_Ground_IronScratch",
+                "source": "levelup",
+                "level": 29
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorBeam",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::Tremor",
+                "source": "levelup",
+                "level": 35
+            },
+            {
+                "WazaID": "EPalWazaID::RockLance",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::RockBeat",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::ThunderStorm",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "PREDATOR_NightBlueHorse_Quest_VikingBoss_Rejoin": [
+            {
+                "WazaID": "EPalWazaID::MudShot",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::DarkBall",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorWave",
+                "source": "levelup",
+                "level": 10
+            },
+            {
+                "WazaID": "EPalWazaID::GhostFlame",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorLockon",
+                "source": "levelup",
+                "level": 20
+            },
+            {
+                "WazaID": "EPalWazaID::ShadowBall",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::Inferno",
+                "source": "levelup",
+                "level": 29
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorBeam",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::Apocalypse",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_NightBlueHorse_Tossin",
+                "source": "levelup",
+                "level": 45
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_NightBlueHorse_DeathStep",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::DarkLegion",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "GYM_Horus_otomo_Quest_DesertBoss": [
+            {
+                "WazaID": "EPalWazaID::FireBlast",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::FlareArrow",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::FireSeed",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::Flamethrower",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_Horus_FlareBird",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::Inferno",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::FireBall",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_Horus_PerfectStorm",
+                "source": "levelup",
+                "level": 55
+            },
+            {
+                "WazaID": "EPalWazaID::HolyBlast",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "GYM_LilyQueen_otomo": [
+            {
+                "WazaID": "EPalWazaID::WindCutter",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::SeedMachinegun",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::SeedMine",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::WaterBall",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::GrassTornado",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::RootAttack",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::SolarBeam",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_LilyQueen_LilyHealing",
+                "source": "levelup",
+                "level": 55
+            },
+            {
+                "WazaID": "EPalWazaID::WindBurst",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "GYM_ThunderDragonMan_otomo": [
+            {
+                "WazaID": "EPalWazaID::Unique_ThunderDragonMan_ThunderSwordAttack",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::LightningStrike",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::SpreadPulse",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::DragonBreath",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::LineThunder",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::ThreeThunder",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::Thunderbolt",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_ThunderDragonMan_NumerousSwordAttack",
+                "source": "levelup",
+                "level": 55
+            },
+            {
+                "WazaID": "EPalWazaID::CommetRain",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "GYM_Horus_otomo": [
+            {
+                "WazaID": "EPalWazaID::FireBlast",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::FlareArrow",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::FireSeed",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::Flamethrower",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_Horus_FlareBird",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::Inferno",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::FireBall",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_Horus_PerfectStorm",
+                "source": "levelup",
+                "level": 55
+            },
+            {
+                "WazaID": "EPalWazaID::HolyBlast",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "GYM_BlackGriffon_otomo": [
+            {
+                "WazaID": "EPalWazaID::AirCanon",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::DarkBall",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::DarkWave",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::GhostFlame",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::ShadowBall",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_BlackGriffon_TackleLaser",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::DarkLaser",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_BlackGriffon_TackleLaser2",
+                "source": "levelup",
+                "level": 55
+            },
+            {
+                "WazaID": "EPalWazaID::DarkLegion",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "GYM_MoonQueen_otomo": [
+            {
+                "WazaID": "EPalWazaID::DarkCanon",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::DarkArrow",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::AirBlade",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::Commet",
+                "source": "levelup",
+                "level": 18
+            },
+            {
+                "WazaID": "EPalWazaID::HolyBlast",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_MoonQueen_MoonBlade",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::StarMine",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_MoonQueen_MoonBeam",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_MoonQueen_IceMoonBlade",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "GYM_SnowTigerBeastman_otomo": [
+            {
+                "WazaID": "EPalWazaID::ThrowRock",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::BlizzardLance",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::FrostBreath",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_SnowTigerBeastman_TrampleSlash",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::Tremor",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::RockBeat",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::DiamondFall",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_SnowTigerBeastman_SnowImpact",
+                "source": "levelup",
+                "level": 55
+            },
+            {
+                "WazaID": "EPalWazaID::DoubleIcicleThrow",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "GYM_BlueSkyDragon_otomo": [
+            {
+                "WazaID": "EPalWazaID::WaterGun",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::AcidRain",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::Commet",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::BlastCanon",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_BlueSkyDragon_Tossin",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_BlueSkyDragon_SweepBreath",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_BlueSkyDragon_DrainStorm",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::CommetRain",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "PREDATOR_Manticore_Dark_Quest_VikingBoss_Capture01": [
+            {
+                "WazaID": "EPalWazaID::DarkCanon",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::FlareArrow",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorWave",
+                "source": "levelup",
+                "level": 10
+            },
+            {
+                "WazaID": "EPalWazaID::Flamethrower",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorLockon",
+                "source": "levelup",
+                "level": 20
+            },
+            {
+                "WazaID": "EPalWazaID::GhostFlame",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::Inferno",
+                "source": "levelup",
+                "level": 29
+            },
+            {
+                "WazaID": "EPalWazaID::PredatorBeam",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_Manticore_InfernoStrike",
+                "source": "levelup",
+                "level": 35
+            },
+            {
+                "WazaID": "EPalWazaID::FireBall",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::DarkLegion",
+                "source": "levelup",
+                "level": 70
+            }
+        ],
+        "ThunderDragonMan_Quest_ElectricBoss": [
+            {
+                "WazaID": "EPalWazaID::Unique_ThunderDragonMan_ThunderSwordAttack",
+                "source": "levelup",
+                "level": 1
+            },
+            {
+                "WazaID": "EPalWazaID::LightningStrike",
+                "source": "levelup",
+                "level": 7
+            },
+            {
+                "WazaID": "EPalWazaID::SpreadPulse",
+                "source": "levelup",
+                "level": 15
+            },
+            {
+                "WazaID": "EPalWazaID::DragonBreath",
+                "source": "levelup",
+                "level": 22
+            },
+            {
+                "WazaID": "EPalWazaID::LineThunder",
+                "source": "levelup",
+                "level": 30
+            },
+            {
+                "WazaID": "EPalWazaID::ThreeThunder",
+                "source": "levelup",
+                "level": 40
+            },
+            {
+                "WazaID": "EPalWazaID::Thunderbolt",
+                "source": "levelup",
+                "level": 50
+            },
+            {
+                "WazaID": "EPalWazaID::Unique_ThunderDragonMan_NumerousSwordAttack",
+                "source": "levelup",
+                "level": 55
+            },
+            {
+                "WazaID": "EPalWazaID::CommetRain",
                 "source": "levelup",
                 "level": 70
             }
